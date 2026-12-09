@@ -1,6 +1,21 @@
-# Awesome B2B Lead Generation, E-Commerce & SaaS Scrapers (Apify + n8n + Make + Clay)
+# Awesome B2B Lead Generation, E-Commerce & SaaS Scrapers (15 Apify Actors + Official MCP Server + n8n + Make + Clay)
 
-Official open-source automation templates, **n8n workflows**, **Make.com blueprints**, **Chrome extensions**, and **Clay.com enrichment recipes** powered by [**StoreIntel Labs (`storeintel`)**](https://apify.com/storeintel) on the Apify Store.
+Official open-source automation templates, **Official MCP Server (`storeintel-mcp`)**, **n8n workflows**, **Make.com blueprints**, **Chrome extensions**, and **Clay.com enrichment recipes** powered by [**StoreIntel Labs (`storeintel`)**](https://apify.com/storeintel) on the Apify Store.
+
+## 🤖 Official MCP Server for Claude Desktop & Cursor (`storeintel-mcp`)
+
+Give Claude Desktop, Cursor, Windsurf, or Cline instant access to **all 15 browserless StoreIntel Apify Actors** with one command:
+
+```bash
+npx -y storeintel-mcp
+```
+
+- **GitHub Repository:** [https://github.com/mikrozar-cell/storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp)
+- **npm Package:** [https://www.npmjs.com/package/storeintel-mcp](https://www.npmjs.com/package/storeintel-mcp)
+- **Glama Verified Listing:** [https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp](https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp)
+- **Official MCP Registry:** `io.github.mikrozar-cell/storeintel-mcp`
+
+---
 
 ## 🧩 Official Chrome & Microsoft Edge Extensions (Free Install)
 
@@ -26,22 +41,29 @@ Official open-source automation templates, **n8n workflows**, **Make.com bluepri
 - **DEV.to TrustMRR 60 Verified SaaS Startups Study (#2):** [https://dev.to/storeintel/we-analyzed-60-stripe-verified-saas-startups-on-trustmrr-tech-stacks-mrr-vs-one-time-sales--54h7](https://dev.to/storeintel/we-analyzed-60-stripe-verified-saas-startups-on-trustmrr-tech-stacks-mrr-vs-one-time-sales--54h7)
 - **DEV.to Manifest V3 Chrome Extensions Architecture (#3):** [https://dev.to/storeintel/how-we-built-published-manifest-v3-b2b-chrome-extensions-using-activetab-only-architecture-zero-3k1a](https://dev.to/storeintel/how-we-built-published-manifest-v3-b2b-chrome-extensions-using-activetab-only-architecture-zero-3k1a)
 
-All 8 Actors and 24 specialized Task configurations run over **ultra-fast asynchronous HTTP / JSON / RPC** with **zero headless browser overhead** (`$0.01–$0.03 per 1,000 items` compute cost).
+All **15 Actors** run over **ultra-fast asynchronous HTTP / JSON / RPC** with **zero headless browser overhead** (`$0.01–$0.03 per 1,000 items` compute cost).
 
 ---
 
-## Complete Directory of 8 Actors & 24 Specialized Scrapers (32 Live Tools)
+## Complete Directory of All 15 Live Apify Actors
 
-| # | Actor / B2B Intelligence Tool | Category | Pricing | Ready Templates |
+| # | Actor / B2B Intelligence Tool | Category | Pricing | Ready Templates / MCP |
 | :--- | :--- | :--- | :--- | :--- |
-| **1** | [**Shopify & WooCommerce Scraper: Products, Stock & Store Leads**](https://apify.com/storeintel/ecommerce-store-intelligence-scraper) | E-Commerce & D2C Lead Generation | `$0.90 / 1,000 products` | [n8n JSON](n8n_workflows/01_ecommerce-store-intelligence-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/01_ecommerce-store-intelligence-scraper.blueprint.json) |
-| **2** | [**Shopify App Store Scraper: Apps, Pricing, Developer Leads & 1-Star Reviews**](https://apify.com/storeintel/shopify-app-store-scraper) | SaaS Churn & Competitor Intelligence | `$1.50 / 1,000 reviews` | [n8n JSON](n8n_workflows/02_shopify-app-store-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/02_shopify-app-store-scraper.blueprint.json) |
-| **3** | [**Chrome Web Store Scraper: Extensions, Trader Emails, Manifest & Reviews**](https://apify.com/storeintel/chrome-web-store-scraper) | Browser Extension & Security Intelligence | `$1.50 / 1,000 reviews` | [n8n JSON](n8n_workflows/03_chrome-web-store-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/03_chrome-web-store-scraper.blueprint.json) |
-| **4** | [**WordPress Plugin Directory Scraper: Active Installs, Support & Reviews**](https://apify.com/storeintel/wordpress-plugin-directory-scraper) | WordPress & WooCommerce Ecosystem Leads | `$1.50 / 1,000 reviews` | [n8n JSON](n8n_workflows/04_wordpress-plugin-directory-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/04_wordpress-plugin-directory-scraper.blueprint.json) |
-| **5** | [**Greenhouse, Lever & Ashby ATS Jobs Scraper: Salaries & B2B Tech Stack Signals**](https://apify.com/storeintel/greenhouse-lever-ashby-jobs-scraper) | B2B Hiring Intent & Tech Stack Intelligence | `$1.20 / 1,000 jobs` | [n8n JSON](n8n_workflows/05_greenhouse-lever-ashby-jobs-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/05_greenhouse-lever-ashby-jobs-scraper.blueprint.json) |
-| **6** | [**Skool Community & Creator Leads Scraper: Estimated MRR, Pricing & Socials**](https://apify.com/storeintel/skool-community-creator-leads-scraper) | Creator Economy & High-Ticket Agency Leads | `$3.00 / 1,000 creator leads` | [n8n JSON](n8n_workflows/06_skool-community-creator-leads-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/06_skool-community-creator-leads-scraper.blueprint.json) |
-| **7** | [**Y Combinator (YC) Startups & Founders Scraper: LinkedIn, X & Batch Data**](https://apify.com/storeintel/y-combinator-startups-founders-scraper) | Venture & Startup Founder Outbound | `$2.50 / 1,000 founder leads` | [n8n JSON](n8n_workflows/07_y-combinator-startups-founders-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/07_y-combinator-startups-founders-scraper.blueprint.json) |
-| **8** | [**Substack Newsletter Leads, Authors & Posts Scraper: Engagement & Sponsorship Data**](https://apify.com/storeintel/substack-newsletter-leads-posts-scraper) | Newsletter Sponsorship & Media Outreach | `$1.50 / 1,000 posts` | [n8n JSON](n8n_workflows/08_substack-newsletter-leads-posts-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/08_substack-newsletter-leads-posts-scraper.blueprint.json) |
+| **1** | [**Shopify & WooCommerce Scraper: Products, Stock & Store Leads**](https://apify.com/storeintel/ecommerce-store-intelligence-scraper) | E-Commerce & D2C Lead Generation | `$0.90 / 1,000 products` | [n8n JSON](n8n_workflows/01_ecommerce-store-intelligence-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/01_ecommerce-store-intelligence-scraper.blueprint.json) · MCP |
+| **2** | [**Shopify App Store Scraper: Apps, Pricing, Developer Leads & 1-Star Reviews**](https://apify.com/storeintel/shopify-app-store-scraper) | SaaS Churn & Competitor Intelligence | `$1.50 / 1,000 reviews` | [n8n JSON](n8n_workflows/02_shopify-app-store-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/02_shopify-app-store-scraper.blueprint.json) · MCP |
+| **3** | [**Chrome Web Store Scraper: Extensions, Trader Emails, Manifest & Reviews**](https://apify.com/storeintel/chrome-web-store-scraper) | Browser Extension & Security Intelligence | `$1.50 / 1,000 reviews` | [n8n JSON](n8n_workflows/03_chrome-web-store-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/03_chrome-web-store-scraper.blueprint.json) · MCP |
+| **4** | [**WordPress Plugin Directory Scraper: Active Installs, Support & Reviews**](https://apify.com/storeintel/wordpress-plugin-directory-scraper) | WordPress & WooCommerce Ecosystem Leads | `$1.50 / 1,000 reviews` | [n8n JSON](n8n_workflows/04_wordpress-plugin-directory-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/04_wordpress-plugin-directory-scraper.blueprint.json) · MCP |
+| **5** | [**Greenhouse, Lever & Ashby ATS Jobs Scraper: Salaries & B2B Tech Stack Signals**](https://apify.com/storeintel/greenhouse-lever-ashby-jobs-scraper) | B2B Hiring Intent & Tech Stack Intelligence | `$1.20 / 1,000 jobs` | [n8n JSON](n8n_workflows/05_greenhouse-lever-ashby-jobs-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/05_greenhouse-lever-ashby-jobs-scraper.blueprint.json) · MCP |
+| **6** | [**Skool Community & Creator Leads Scraper: Estimated MRR, Pricing & Socials**](https://apify.com/storeintel/skool-community-creator-leads-scraper) | Creator Economy & High-Ticket Agency Leads | `$3.00 / 1,000 creator leads` | [n8n JSON](n8n_workflows/06_skool-community-creator-leads-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/06_skool-community-creator-leads-scraper.blueprint.json) · MCP |
+| **7** | [**Y Combinator (YC) Startups & Founders Scraper: LinkedIn, X & Batch Data**](https://apify.com/storeintel/y-combinator-startups-founders-scraper) | Venture & Startup Founder Outbound | `$2.50 / 1,000 founder leads` | [n8n JSON](n8n_workflows/07_y-combinator-startups-founders-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/07_y-combinator-startups-founders-scraper.blueprint.json) · MCP |
+| **8** | [**Substack Newsletter Leads, Authors & Posts Scraper: Engagement & Sponsorship Data**](https://apify.com/storeintel/substack-newsletter-leads-posts-scraper) | Newsletter Sponsorship & Media Outreach | `$1.50 / 1,000 posts` | [n8n JSON](n8n_workflows/08_substack-newsletter-leads-posts-scraper_n8n_workflow.json) · [Make Blueprint](make_blueprints/08_substack-newsletter-leads-posts-scraper.blueprint.json) · MCP |
+| **9** | [**Bulk Website Email, Phone, Socials & Tech-Stack Scraper**](https://apify.com/storeintel/website-email-phone-socials-tech-scraper) | B2B Contact & Tech-Stack Enrichment | `$2.00 / 1,000 domains` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
+| **10** | [**Reddit Posts, Comments & B2B Buying-Intent Lead Scraper**](https://apify.com/storeintel/reddit-posts-comments-lead-scraper) | Social Listening & Buying Intent | `$2.00 / 1,000 posts` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
+| **11** | [**Google Play Store Apps & Developer Leads Scraper**](https://apify.com/storeintel/google-play-apps-developer-leads-scraper) | App Store & ASO Lead Generation | `$2.00 / 1,000 apps` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
+| **12** | [**Apple App Store iOS Apps & Developer Leads Scraper**](https://apify.com/storeintel/apple-app-store-apps-developer-leads-scraper) | iOS App Store & Developer Leads | `$2.00 / 1,000 apps` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
+| **13** | [**GitHub Repositories & Developer Leads Scraper**](https://apify.com/storeintel/github-repos-developers-leads-scraper) | DevTools & Technical Recruiting | `$2.00 / 1,000 leads` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
+| **14** | [**Etsy Shop Listings & Price Monitor Scraper**](https://apify.com/storeintel/etsy-shop-listings-price-scraper) | E-Commerce & Marketplace Monitoring | `$2.00 / 1,000 listings` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
+| **15** | [**Bulk Website Technical SEO Audit & Score Scraper**](https://apify.com/storeintel/website-technical-seo-audit-scraper) | SEO Agency & Cold-Outreach Auditing | `$2.00 / 1,000 audits` | [storeintel-mcp](https://github.com/mikrozar-cell/storeintel-mcp) |
 
 ---
 

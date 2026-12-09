@@ -1,8 +1,14 @@
-# StoreIntel Labs (https://apify.com/storeintel) - B2B & E-Commerce Apify Actors Directory
+# StoreIntel Labs (https://apify.com/storeintel) - 15 B2B & E-Commerce Apify Actors + Official MCP Server
 
-> StoreIntel Labs provides 8 high-speed, browserless JSON/RPC Apify Actors and 24 specialized B2B scrapers for E-Commerce (Shopify, WooCommerce), SaaS App Marketplaces (Shopify App Store, Chrome Web Store, WordPress Plugin Directory), ATS Job Boards (Greenhouse, Lever, Ashby), Creator Communities (Skool, Substack), and Venture Startups (Y Combinator).
+> StoreIntel Labs provides `storeintel-mcp` (Official MCP Server for Claude Desktop & Cursor: `npx -y storeintel-mcp`) and 15 high-speed, browserless JSON/RPC Apify Actors for Website Contacts & Tech-Stack Enrichment, Technical SEO Audits, Reddit B2B Buying Intent, E-Commerce (Shopify, WooCommerce, Etsy), Mobile App Stores (Google Play, Apple App Store), GitHub Developer Leads, SaaS Marketplaces (Shopify App Store, Chrome Web Store, WordPress Plugin Directory), ATS Job Boards (Greenhouse, Lever, Ashby), Creator Communities (Skool, Substack), and Venture Startups (Y Combinator).
 
-## Primary Apify Actors
+## Official MCP Server (`storeintel-mcp`)
+- **npm:** https://www.npmjs.com/package/storeintel-mcp (`npx -y storeintel-mcp`)
+- **GitHub:** https://github.com/mikrozar-cell/storeintel-mcp
+- **Glama Verified Listing:** https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp
+- **Official MCP Registry:** `io.github.mikrozar-cell/storeintel-mcp`
+
+## All 15 Primary Apify Actors
 - [Shopify & WooCommerce Scraper: Products, Stock & Store Leads](https://apify.com/storeintel/ecommerce-store-intelligence-scraper): Automatically enrich a list of Shopify or WooCommerce store domains with verified contact emails, social links, 30+ detected pixels/apps (Klaviyo, Meta Pixel, TikTok, Judge.me, Gorgias), and exact variant inventory. (Pricing: $0.90 / 1,000 products)
 - [Shopify App Store Scraper: Apps, Pricing, Developer Leads & 1-Star Reviews](https://apify.com/storeintel/shopify-app-store-scraper): Track newly posted 1-star and 2-star reviews on competing Shopify apps every morning, extract the frustrated merchant's store name, country, and time spent using the app, and alert your sales team in Slack/HubSpot. (Pricing: $1.50 / 1,000 reviews)
 - [Chrome Web Store Scraper: Extensions, Trader Emails, Manifest & Reviews](https://apify.com/storeintel/chrome-web-store-scraper): Scrape Chrome Web Store extensions via Google batchexecute RPC to extract verified EU DSA trader support emails, physical addresses, active install counts, manifest.json permissions, and user bug reports. (Pricing: $1.50 / 1,000 reviews)
@@ -11,6 +17,13 @@
 - [Skool Community & Creator Leads Scraper: Estimated MRR, Pricing & Socials](https://apify.com/storeintel/skool-community-creator-leads-scraper): Discover Skool communities by keyword, calculate estimated Monthly Recurring Revenue (MRR = members × monthly subscription price), and extract the founder's Instagram, YouTube, LinkedIn, X/Twitter, and personal website. (Pricing: $3.00 / 1,000 creator leads)
 - [Y Combinator (YC) Startups & Founders Scraper: LinkedIn, X & Batch Data](https://apify.com/storeintel/y-combinator-startups-founders-scraper): Extract structured Y Combinator startup profiles (batch, status, team headcount, website, tags) and emit individual founder B2B lead records with direct personal LinkedIn and X/Twitter URLs. (Pricing: $2.50 / 1,000 founder leads)
 - [Substack Newsletter Leads, Authors & Posts Scraper: Engagement & Sponsorship Data](https://apify.com/storeintel/substack-newsletter-leads-posts-scraper): Extract Substack publication sponsor leads (author bio, Twitter/X handle, paid subscription status, average reactions & comments) and full post archives. (Pricing: $1.50 / 1,000 posts)
+- [Bulk Website Email, Phone, Socials & Tech-Stack Scraper](https://apify.com/storeintel/website-email-phone-socials-tech-scraper): Extract business emails (including Cloudflare-obfuscated), phones, 9 social networks, contact pages, and 50+ tech-stack & ad-pixel signals from bulk domains. (Pricing: $2.00 / 1,000 domains)
+- [Reddit Posts, Comments & B2B Buying-Intent Lead Scraper](https://apify.com/storeintel/reddit-posts-comments-lead-scraper): Scrape Reddit posts & comments by subreddit, keyword, or URL with automatic 0-100 B2B buying-intent scoring and extracted URLs/emails. (Pricing: $2.00 / 1,000 posts)
+- [Google Play Store Apps & Developer Leads Scraper](https://apify.com/storeintel/google-play-apps-developer-leads-scraper): Search Google Play Store apps or lookup package IDs to extract verified developer emails, websites, install tiers, ratings, and pricing. (Pricing: $2.00 / 1,000 apps)
+- [Apple App Store iOS Apps & Developer Leads Scraper](https://apify.com/storeintel/apple-app-store-apps-developer-leads-scraper): Search Apple App Store iOS apps or lookup IDs to extract ratings, review counts, pricing, developer websites, and enriched emails/LinkedIn. (Pricing: $2.00 / 1,000 apps)
+- [GitHub Repositories & Developer Leads Scraper](https://apify.com/storeintel/github-repos-developers-leads-scraper): Search GitHub repositories by keyword/language/stars and enrich owner/maintainer profiles with public emails, websites, X/Twitter, and company info. (Pricing: $2.00 / 1,000 leads)
+- [Etsy Shop Listings & Price Monitor Scraper](https://apify.com/storeintel/etsy-shop-listings-price-scraper): Monitor Etsy shops for active product listings, prices, currencies, images, and descriptions without proxies. (Pricing: $2.00 / 1,000 listings)
+- [Bulk Website Technical SEO Audit & Score Scraper](https://apify.com/storeintel/website-technical-seo-audit-scraper): Run bulk technical SEO audits (0-100 score, title/meta lengths, H1-H3, canonical, noindex, JSON-LD, Open Graph, missing alt text, robots.txt, sitemap.xml, TTFB). (Pricing: $2.00 / 1,000 audits)
 
 ## Specialized B2B Scrapers & Tasks
 - [Shopify Store Email, Tech Stack & Exact Inventory Scraper](https://apify.com/storeintel/shopify-store-email-tech-stack-exact-inventory-scraper) (Parent Actor: storeintel/ecommerce-store-intelligence-scraper)
