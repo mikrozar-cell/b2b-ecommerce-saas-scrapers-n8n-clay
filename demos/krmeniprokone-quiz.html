@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Výživový poradce pro vašeho koně — Interaktivní demo pro Krmeniprokone.cz</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --primary: #2f5d3a;
+      --primary-hover: #24482d;
+      --accent: #b8823c;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e1d8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .demo-banner {
+      max-width: 720px;
+      margin: 0 auto 16px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .widget {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 8px 24px rgba(31, 41, 55, 0.06);
+    }
+    .header {
+      margin-bottom: 20px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      background: #e8f3eb;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.55rem;
+      color: #111827;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .progress-wrap {
+      height: 6px;
+      background: #edeae2;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 18px 0 22px;
+    }
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      width: 25%;
+      transition: width 0.25s ease;
+    }
+    .step-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 0 0 14px;
+    }
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .opt-btn {
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+    .opt-btn:hover {
+      border-color: var(--primary);
+      background: #f9fcf9;
+    }
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: #edf6ef;
+      box-shadow: 0 0 0 2px rgba(47, 93, 58, 0.15);
+    }
+    .opt-title {
+      display: block;
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .opt-desc {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      padding: 11px 20px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-primary:disabled {
+      background: #cbd5e1;
+      cursor: not-allowed;
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover { background: #f3f4f6; }
+    .results-grid {
+      display: grid;
+      gap: 14px;
+      margin: 18px 0 22px;
+    }
+    .rec-card {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: #fcfbf8;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .rec-card h3 {
+      margin: 0 0 4px;
+      font-size: 1.05rem;
+      color: #111827;
+    }
+    .rec-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      max-width: 440px;
+    }
+    .summary-pill {
+      display: inline-block;
+      background: #f3f0e8;
+      color: #374151;
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin: 0 6px 6px 0;
+    }
+    .footer-note {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    <span><strong>Interaktivní ukázka pro Krmeniprokone.cz</strong> — snadno vložitelná přímo do Shoptetu (1 HTML blok)</span>
+    <span>Pripraveno: Sergey Gorbunov</span>
+  </div>
+
+  <div class="widget" id="quiz-root">
+    <div class="header">
+      <span class="tag">Výživový poradce • Krmeniprokone.cz</span>
+      <h1>Vyberte ideální krmivo pro vašeho koně</h1>
+      <p class="subtitle">Odpovězte na 4 krátké otázky a ihned získáte doporučení konkrétních krmiv a doplňků z našeho e-shopu.</p>
+      <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
+    </div>
+
+    <div id="step-container"></div>
+
+    <div class="footer-note">
+      * V ostré verzi lze pravidla doporučení, konkrétní SKU produkty (včetně fotek, cen a tlačítka „Do košíku“) i případný sběr e-mailu snadno upravovat přímo v jednoduché tabulce bez programování.
+    </div>
+  </div>
+
+  <script>
+    const STEPS = [
+      {
+        key: "workload",
+        title: "1. Jaká je pracovní zátěž vašeho koně?",
+        options: [
+          { value: "hobby", title: "Hobby / lehká zátěž", desc: "Rekreační ježdění, procházky, pastvina" },
+          { value: "medium", title: "Střední zátěž", desc: "Pravidelný trénink 4–5× týdně" },
+          { value: "sport", title: "Vysoká sportovní zátěž", desc: "Závody, intenzivní trénink, potřeba energie" },
+          { value: "senior", title: "Senior / rekonvalescence", desc: "Starší kůň, nižší aktivita, podpora trávení" }
+        ]
+      },
+      {
+        key: "temperament",
+        title: "2. Jaký je temperament a citlivost na energii?",
+        options: [
+          { value: "hot", title: "Vzrušivý / horkokrevný", desc: "Potřebuje krmivo bez ovsa s klidnou energií" },
+          { value: "balanced", title: "Vyrovnaný", desc: "Standardní reakce na běžné krmné dávky" },
+          { value: "lazy", title: "Klidnější / potřebuje impulz", desc: "Uvítá rychlejší a snadno dostupnou energii" }
+        ]
+      },
+      {
+        key: "health",
+        title: "3. Má kůň specifické výživové potřeby?",
+        options: [
+          { value: "none", title: "Bez omezení", desc: "Zdravý kůň, standardní péče" },
+          { value: "stomach", title: "Citlivé trávení / žaludek", desc: "Vhodný mash, řezanka, nízký škrob" },
+          { value: "joints", title: "Klouby, kopyta nebo srst", desc: "Potřebuje cílený výživový doplněk" },
+          { value: "weight", title: "Potřeba nasvalit / přibrat", desc: "Vyšší obsah kvalitních bílkovin a tuků" }
+        ]
+      },
+      {
+        key: "form",
+        title: "4. Jakou formu krmiva váš kůň preferuje?",
+        options: [
+          { value: "musli", title: "Müsli", desc: "Chutná směs vloček a bylinek" },
+          { value: "granule", title: "Granule", desc: "Snadné dávkování, bez vybírání" },
+          { value: "mash", title: "Mash / máčené krmivo", desc: "Šetrné pro trávení i starší koně" },
+          { value: "any", title: "Nezáleží — doporučte nejlepší", desc: "Vybereme optimální kombinaci" }
+        ]
+      }
+    ];
+
+    const state = { step: 0, answers: {} };
+
+    function render() {
+      const container = document.getElementById("step-container");
+      const bar = document.getElementById("progress-bar");
+
+      if (state.step < STEPS.length) {
+        const s = STEPS[state.step];
+        bar.style.width = (((state.step + 1) / (STEPS.length + 1)) * 100) + "%";
+        const selected = state.answers[s.key];
+
+        container.innerHTML = `
+          <div class="step-title">${s.title}</div>
+          <div class="options">
+            ${s.options.map(o => `
+              <button type="button" class="opt-btn ${selected === o.value ? "selected" : ""}" data-val="${o.value}">
+                <span class="opt-title">${o.title}</span>
+                <span class="opt-desc">${o.desc}</span>
+              </button>
+            `).join("")}
+          </div>
+          <div class="nav-row">
+            <button type="button" class="btn btn-ghost" id="btn-back" ${state.step === 0 ? "disabled" : ""}>← Zpět</button>
+            <button type="button" class="btn btn-primary" id="btn-next" ${selected ? "" : "disabled"}>
+              ${state.step === STEPS.length - 1 ? "Zobrazit doporučení →" : "Další krok →"}
+            </button>
+          </div>
+        `;
+
+        container.querySelectorAll(".opt-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            state.answers[s.key] = btn.getAttribute("data-val");
+            render();
+          });
+        });
+
+        document.getElementById("btn-back").addEventListener("click", () => {
+          if (state.step > 0) { state.step--; render(); }
+        });
+        document.getElementById("btn-next").addEventListener("click", () => {
+          if (state.answers[s.key]) { state.step++; render(); }
+        });
+      } else {
+        bar.style.width = "100%";
+        const recs = buildRecommendations(state.answers);
+        const labels = STEPS.map(s => {
+          const found = s.options.find(o => o.value === state.answers[s.key]);
+          return found ? found.title : "";
+        });
+
+        container.innerHTML = `
+          <div class="step-title">Doporučená krmná dávka na míru</div>
+          <div style="margin-bottom: 14px;">
+            ${labels.map(l => `<span class="summary-pill">✓ ${l}</span>`).join("")}
+          </div>
+          <div class="results-grid">
+            ${recs.map(r => `
+              <div class="rec-card">
+                <div>
+                  <h3>${r.title}</h3>
+                  <p>${r.reason}</p>
+                </div>
+                <a class="btn btn-primary" href="${r.url}" target="_blank" rel="noopener">Zobrazit v e-shopu →</a>
+              </div>
+            `).join("")}
+          </div>
+          <div class="nav-row">
+            <button type="button" class="btn btn-ghost" id="btn-restart">↻ Vyplnit dotazník znovu</button>
+            <a class="btn btn-primary" href="https://www.krmeniprokone.cz/krmiva-pro-kone/" target="_blank" rel="noopener">Prohlédnout celý sortiment</a>
+          </div>
+        `;
+        document.getElementById("btn-restart").addEventListener("click", () => {
+          state.step = 0;
+          state.answers = {};
+          render();
+        });
+      }
+    }
+
+    function buildRecommendations(a) {
+      const recs = [];
+      if (a.temperament === "hot" || a.workload === "hobby") {
+        recs.push({
+          title: "Krmiva bez ovsa (Müsli / Granule)",
+          reason: "Ideální volba pro klidnou, vyrovnanou energii bez zbytečné vzrušivosti při hobby nebo lehčí zátěži.",
+          url: "https://www.krmeniprokone.cz/bez-ovsa/"
+        });
+      }
+      if (a.form === "musli" || (a.form === "any" && a.workload !== "senior")) {
+        recs.push({
+          title: "Kvalitní müsli pro koně",
+          reason: "Vysoká chutnost a vyvážený poměr vlákniny a energie přesně podle vaší zvolené zátěže.",
+          url: "https://www.krmeniprokone.cz/musli/"
+        });
+      }
+      if (a.form === "granule" || a.workload === "sport") {
+        recs.push({
+          title: "By Nature Granule & granulovaná krmiva",
+          reason: "Přesné dávkování živin pro pravidelnou nebo sportovní zátěž bez rizika přebírání krmiva.",
+          url: "https://www.krmeniprokone.cz/granule/"
+        });
+      }
+      if (a.health === "stomach" || a.form === "mash" || a.workload === "senior") {
+        recs.push({
+          title: "Mashe a řezanka pro zdravé trávení",
+          reason: "Šetrná podpora zažívání, hydratace a regenerace — skvělé pro citlivý žaludek i starší koně.",
+          url: "https://www.krmeniprokone.cz/mashe/"
+        });
+      }
+      if (a.health === "joints" || a.health === "weight" || a.workload === "sport") {
+        recs.push({
+          title: "Doplňky výživy (Audevard & minerály)",
+          reason: "Cílená podpora kloubů, kopyt, srsti a osvalení k základní krmné dávce.",
+          url: "https://www.krmeniprokone.cz/doplnky-vyzivy/"
+        });
+      }
+      return recs.slice(0, 3);
+    }
+
+    render();
+  </script>
+</body>
+</html>
