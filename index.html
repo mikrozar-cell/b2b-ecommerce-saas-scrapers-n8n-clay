@@ -3,1459 +3,960 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StoreIntel Labs — 15 Browserless B2B & E-Commerce Apify Scrapers + Official MCP Server (Claude & Cursor)</title>
-  <meta name="description" content="Official hub of StoreIntel Labs: storeintel-mcp (Official MCP Server for Claude Desktop & Cursor), 15 browserless Apify Actors, Make.com blueprints, n8n workflows, and Clay.com enrichment recipes for Website Contacts, Technical SEO, Reddit Buying Intent, Shopify, WooCommerce, Etsy, Google Play, Apple App Store, GitHub, YC, ATS Jobs, Skool, and Substack." />
+  <title>StoreIntel Labs — Official MCP Server &amp; 15 Browserless B2B, SEO &amp; E-Commerce Scrapers</title>
+  <meta name="description" content="Official hub of StoreIntel Labs: storeintel-mcp (Official MCP Server for Claude Desktop &amp; Cursor), 15 browserless Apify scrapers, n8n workflows, Make.com blueprints, and Clay.com recipes." />
   <link rel="canonical" href="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="StoreIntel Labs — 15 Browserless Scrapers + Official MCP Server" />
+  <meta property="og:description" content="Give Claude Desktop &amp; Cursor 15 browserless B2B, technical SEO, app store, Reddit &amp; e-commerce scrapers in one command (npx -y storeintel-mcp)." />
+  <meta property="og:url" content="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/" />
+  <link rel="stylesheet" href="mcp/mcp-page.css" />
   <script src="analytics.js"></script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "StoreIntel Labs — 15 Browserless B2B, E-Commerce, App Store & SEO Scrapers + storeintel-mcp",
-  "description": "Official MCP Server (npx -y storeintel-mcp) and 15 browserless Apify Actors + automation templates for Website Contacts, Technical SEO, Reddit Buying Intent, Shopify, WooCommerce, Etsy, Google Play, Apple App Store, GitHub, Y Combinator, Greenhouse/Lever/Ashby, Skool, Substack, Chrome Web Store, and WordPress.",
-  "numberOfItems": 40,
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify & WooCommerce Scraper: Products, Stock & Store Leads",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/ecommerce-store-intelligence-scraper",
-        "description": "Automatically enrich a list of Shopify or WooCommerce store domains with verified contact emails, social links, 30+ detected pixels/apps (Klaviyo, Meta Pixel, TikTok, Judge.me, Gorgias), and exact variant inventory.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify Store Email, Tech Stack & Exact Inventory Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/shopify-store-email-tech-stack-exact-inventory-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "WooCommerce & Shopify Product Price & Discount Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/woocommerce-product-price-inventory-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify Judge.me, Okendo & Yotpo Product Reviews Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/shopify-judgeme-loox-yotpo-reviews-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 5,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify App Store Scraper: Apps, Pricing, Developer Leads & 1-Star Reviews",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/shopify-app-store-scraper",
-        "description": "Track newly posted 1-star and 2-star reviews on competing Shopify apps every morning, extract the frustrated merchant's store name, country, and time spent using the app, and alert your sales team in Slack/HubSpot.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify App 1-Star Reviews & Competitor Churn Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/shopify-app-1-star-churn-leads-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 7,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify App Developer Emails, Pricing Plans & SaaS Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/shopify-app-developer-email-pricing-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 8,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Shopify App Store Category Ranking & Keyword Discovery Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/shopify-category-competitor-ranking-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 9,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Chrome Web Store Scraper: Extensions, Trader Emails, Manifest & Reviews",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/chrome-web-store-scraper",
-        "description": "Scrape Chrome Web Store extensions via Google batchexecute RPC to extract verified EU DSA trader support emails, physical addresses, active install counts, manifest.json permissions, and user bug reports.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 10,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Chrome Extension Developer Email, Trader Address & SaaS Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/chrome-extension-developer-email-trader-lead-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 11,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Chrome Extension User Reviews, Bug Reports & Churn Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/chrome-extension-reviews-bug-churn-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 12,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Chrome Extension Manifest V3 Permissions & Security Auditor",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/chrome-extension-manifest-permissions-security-auditor",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 13,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "WordPress Plugin Directory Scraper: Active Installs, Support & Reviews",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/wordpress-plugin-directory-scraper",
-        "description": "Query the official WordPress.org Plugin API for active installs, support thread resolution rates, PHP/WP compatibility, donate/commercial links, and 1-star user reviews.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 14,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "WooCommerce & WordPress Plugin Active Installs & Developer Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/woocommerce-plugin-active-installs-leads-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 15,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "WordPress Plugin 1-Star Reviews & Competitor Churn Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/wordpress-plugin-1-star-reviews-churn-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 16,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Abandoned WordPress Plugins & Unresolved Support Threads Finder",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/wordpress-abandoned-plugin-unresolved-support-finder",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 17,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Greenhouse, Lever & Ashby ATS Jobs Scraper: Salaries & B2B Tech Stack Signals",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/greenhouse-lever-ashby-jobs-scraper",
-        "description": "Automatically scrape open roles across Greenhouse, Lever, and AshbyHQ job boards, parse salary ranges, and detect 80+ enterprise SaaS/cloud tools (Snowflake, AWS, Kubernetes, Salesforce, HubSpot, Datadog) mentioned in job descriptions.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 18,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Greenhouse Job Board, Salaries & Tech Stack Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/greenhouse-job-board-salaries-tech-stack-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 19,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Ashby & Lever Startup Jobs & Hiring Signals Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/ashby-lever-startup-jobs-hiring-signals-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 20,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "B2B Company Tech Stack & Hiring Velocity Detector",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/b2b-company-tech-stack-hiring-velocity-detector",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 21,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Skool Community & Creator Leads Scraper: Estimated MRR, Pricing & Socials",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/skool-community-creator-leads-scraper",
-        "description": "Discover Skool communities by keyword, calculate estimated Monthly Recurring Revenue (MRR = members \u00d7 monthly subscription price), and extract the founder's Instagram, YouTube, LinkedIn, X/Twitter, and personal website.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 22,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Skool Paid Community MRR & Pricing Calculator Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/skool-paid-community-mrr-revenue-calculator-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 23,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Skool Creator Instagram, YouTube & Social Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/skool-creator-instagram-youtube-email-leads-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 24,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Skool High-Commission Affiliate Communities Finder",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/skool-affiliate-program-high-ticket-courses-finder",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 25,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Y Combinator (YC) Startups & Founders Scraper: LinkedIn, X & Batch Data",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/y-combinator-startups-founders-scraper",
-        "description": "Extract structured Y Combinator startup profiles (batch, status, team headcount, website, tags) and emit individual founder B2B lead records with direct personal LinkedIn and X/Twitter URLs.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 26,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "YC Founder LinkedIn & X/Twitter B2B Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/yc-founder-linkedin-twitter-b2b-leads-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 27,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Y Combinator AI Startups & Batch Directory Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/y-combinator-w24-s24-ai-startups-directory-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 28,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "YC Startup Team Size, Website & Socials Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/yc-startup-team-size-hiring-status-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 29,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Substack Newsletter Leads, Authors & Posts Scraper: Engagement & Sponsorship Data",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/substack-newsletter-leads-posts-scraper",
-        "description": "Extract Substack publication sponsor leads (author bio, Twitter/X handle, paid subscription status, average reactions & comments) and full post archives.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 30,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Substack Newsletter B2B Sponsorship Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/substack-newsletter-b2b-sponsorship-leads-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 31,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Substack Posts, Reactions & Engagement Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/substack-top-posts-engagement-metrics-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 32,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Substack Paid Newsletter Authors & Socials Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/substack-paid-newsletter-authors-twitter-scraper",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 33,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "StoreIntel MCP Server (storeintel-mcp)",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Cross-Platform (Node.js / npx)",
-        "url": "https://www.npmjs.com/package/storeintel-mcp",
-        "description": "Official Model Context Protocol (MCP) server wrapping all 15 StoreIntel browserless Apify scrapers for Claude Desktop, Cursor, Windsurf, and Cline.",
-        "author": {
-          "@type": "Organization",
-          "name": "StoreIntel Labs",
-          "url": "https://apify.com/storeintel"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 34,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Bulk Website Email, Phone, Socials & Tech-Stack Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/website-email-phone-socials-tech-scraper",
-        "description": "Extract business emails (including Cloudflare-obfuscated), phones, 9 social networks, contact pages, and 50+ tech-stack & ad-pixel signals from bulk domains.",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 35,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Reddit Posts, Comments & B2B Buying-Intent Lead Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/reddit-posts-comments-lead-scraper",
-        "description": "Scrape Reddit posts & comments by subreddit, keyword, or URL with automatic 0-100 B2B buying-intent scoring and extracted URLs/emails.",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 36,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Google Play Store Apps & Developer Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/google-play-apps-developer-leads-scraper",
-        "description": "Search Google Play Store apps or lookup package IDs to extract verified developer emails, websites, install tiers, ratings, and pricing.",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 37,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Apple App Store iOS Apps & Developer Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/apple-app-store-apps-developer-leads-scraper",
-        "description": "Search Apple App Store iOS apps or lookup IDs to extract ratings, review counts, pricing, developer websites, and enriched emails/LinkedIn.",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 38,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "GitHub Repositories & Developer Leads Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/github-repos-developers-leads-scraper",
-        "description": "Search GitHub repositories by keyword/language/stars and enrich owner/maintainer profiles with public emails, websites, X/Twitter, and company info.",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 39,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Etsy Shop Listings & Price Monitor Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/etsy-shop-listings-price-scraper",
-        "description": "Monitor Etsy shops for active product listings, prices, currencies, images, and descriptions without proxies.",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 40,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Bulk Website Technical SEO Audit & Score Scraper",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Cloud / Web / API",
-        "url": "https://apify.com/storeintel/website-technical-seo-audit-scraper",
-        "description": "Run bulk technical SEO audits (0-100 score, title/meta lengths, H1-H3, canonical, noindex, JSON-LD, Open Graph, missing alt text, robots.txt, sitemap.xml, TTFB).",
-        "author": { "@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel" }
-      }
-    }
-  ]
-}
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "StoreIntel Labs — Official MCP Server & 15 Browserless B2B, SEO & E-Commerce Scrapers", "description": "Official Model Context Protocol (MCP) server (npx -y storeintel-mcp) wrapping 15 browserless Apify scrapers for Claude Desktop, Cursor, Clay, n8n, and Make.com.", "numberOfItems": 16, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "StoreIntel MCP Server (storeintel-mcp)", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-Platform (Node.js / npx)", "url": "https://www.npmjs.com/package/storeintel-mcp", "description": "Official MIT open-source MCP server wrapping 15 browserless Apify scrapers for Claude Desktop, Cursor, Windsurf, and Cline.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "Website Email, Phone, Socials & Tech-Stack Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/website-contacts-tech-stack-mcp.html", "description": "Extract business emails (including Cloudflare-obfuscated), phones, 9 social networks, contact pages, and 50+ CMS, CRM, and ad-pixel signals in bulk.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "Bulk Website Technical SEO Audit & Score Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/technical-seo-audit-mcp.html", "description": "Score prospects 0–100 in bulk: checks title & meta lengths, H1–H3 hierarchy, canonical & noindex, JSON-LD, Open Graph, missing alt tags, robots.txt, sitemap.xml, and TTFB.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "Shopify & WooCommerce Scraper: Products, Stock & Leads", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/shopify-woocommerce-scraper-mcp.html", "description": "Enrich Shopify and WooCommerce store domains with verified emails, social links, 30+ detected pixels/apps (Klaviyo, Meta Pixel, Judge.me, Gorgias), and exact variant inventory.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareApplication", "name": "Reddit Posts, Comments & Buying-Intent Lead Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/reddit-b2b-buying-intent-mcp.html", "description": "Monitor subreddits and keywords with 0–100 B2B buying-intent scoring (tool recommendations, competitor alternatives) via resilient 4-engine fallback.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareApplication", "name": "Google Play Store Apps & Developer Leads Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/google-play-developer-leads-mcp.html", "description": "Search Android apps by keyword or package ID to extract verified public developer emails, websites, install tiers, star ratings, and ASO lead scores.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "SoftwareApplication", "name": "Apple App Store iOS Apps & Developer Leads Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/apple-app-store-leads-mcp.html", "description": "Query Apple's official iTunes Search & Lookup API and automatically enrich iOS developer websites with verified business emails and LinkedIn profiles.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "SoftwareApplication", "name": "GitHub Repositories & Maintainer Leads Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/github-repos-developer-leads-mcp.html", "description": "Find active open-source repositories by topic, language, or star count and enrich owner profiles with public emails, personal websites, X/Twitter, and company info.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "SoftwareApplication", "name": "Etsy Shop Listings & Price Monitor Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/etsy-shop-listings-mcp.html", "description": "Monitor competitor Etsy shops via official shop RSS feeds for active product listings, prices, currencies, and images — zero proxies or DataDome blocks.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "SoftwareApplication", "name": "Y Combinator (YC) Startups & Founders Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/yc-startups-founders-mcp.html", "description": "Extract Y Combinator startup profiles (batch, status, team size, website) and emit individual founder B2B lead records with direct personal LinkedIn and X URLs.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "SoftwareApplication", "name": "Greenhouse, Lever & Ashby ATS Jobs & Tech-Stack Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/ats-jobs-tech-stack-mcp.html", "description": "Scrape open roles across Greenhouse, Lever, and AshbyHQ job boards, parse salary ranges, and detect 80+ enterprise SaaS/cloud tools mentioned in job descriptions.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "SoftwareApplication", "name": "Skool Community & Creator Leads Scraper (Est. MRR)", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/skool-communities-mrr-mcp.html", "description": "Discover Skool communities by keyword, estimate Monthly Recurring Revenue (members × price), and extract founder Instagram, YouTube, LinkedIn, X, and website.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "SoftwareApplication", "name": "Substack Newsletter Sponsor Leads & Posts Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/substack-newsletter-leads-mcp.html", "description": "Extract Substack publication sponsor leads (author bio, X/Twitter handle, paid subscription status, average reactions & comments) and full post archives.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "SoftwareApplication", "name": "Shopify App Store Scraper: Pricing & 1-Star Churn Leads", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/shopify-app-store-churn-mcp.html", "description": "Track newly posted 1-star and 2-star reviews on competing Shopify apps, extract frustrated merchant store names, countries, and tenure, plus pricing plans.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 15, "item": {"@type": "SoftwareApplication", "name": "Chrome Web Store Scraper: Trader Emails & Reviews", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/chrome-web-store-scraper-mcp.html", "description": "Query Chrome Web Store extensions via Google RPC to extract verified EU DSA trader emails, physical addresses, active install counts, Manifest V3 permissions, and bug reports.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}, {"@type": "ListItem", "position": 16, "item": {"@type": "SoftwareApplication", "name": "WordPress.org Plugin Directory & Churn Scraper", "applicationCategory": "BusinessApplication", "operatingSystem": "Cloud / Web / MCP / API", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/wordpress-plugins-scraper-mcp.html", "description": "Query the official WordPress.org Plugin API for active installs, support ticket resolution rates, PHP/WP compatibility, author websites, and 1-star user reviews.", "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}}]}</script>
   <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --border: #e2e8f0;
-      --accent: #2563eb;
-      --accent-green: #059669;
-      --text: #0f172a;
-      --muted: #475569;
+    /* Hub-specific editorial extensions on top of mcp/mcp-page.css */
+    .hero-hub {
+      padding: 44px 0 54px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 44px;
+      align-items: center;
     }
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      max-width: 100vw;
-      overflow-x: hidden;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
     }
-    header {
-      background: #ffffff;
-      padding: 48px 24px 32px;
-      text-align: center;
-      border-bottom: 1px solid var(--border);
+    .metric-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
     }
-    h1 {
-      font-size: 2.15rem;
-      font-weight: 800;
-      max-width: 980px;
-      margin: 0 auto 14px;
-      letter-spacing: -0.025em;
-      color: var(--text);
+    .metric-lbl {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
     }
-    .subtitle {
-      color: var(--muted);
-      max-width: 780px;
-      margin: 0 auto 24px;
-      font-size: 1.02rem;
-    }
-    .top-links {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-    .container {
-      max-width: 1120px;
-      width: 100%;
-      margin: 32px auto 80px;
-      padding: 0 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-      width: 100%;
-      min-width: 0;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    }
-    .card-header {
+    .filter-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 12px;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .filter-pills {
+      display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
-    .badge {
-      background: #eff6ff;
-      color: var(--accent);
-      border: 1px solid #bfdbfe;
-      padding: 4px 12px;
+    .filter-btn {
+      padding: 7px 14px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-family: 'DM Sans', sans-serif;
       font-weight: 600;
-    }
-    .price-tag {
-      background: #ecfdf5;
-      color: var(--accent-green);
-      border: 1px solid #a7f3d0;
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 600;
-    }
-    h2 {
-      margin: 8px 0 12px;
-      font-size: 1.32rem;
-      font-weight: 700;
-    }
-    h2 a {
-      color: var(--text);
-      text-decoration: none;
-    }
-    h2 a:hover {
-      color: var(--accent);
-    }
-    .desc {
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-    .btn-row {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 20px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 9px 15px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.86rem;
-      text-decoration: none;
+      font-size: 0.85rem;
+      cursor: pointer;
       transition: all 0.15s;
     }
-    .btn-primary {
-      background: var(--accent);
+    .filter-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .filter-btn.active {
+      background: var(--ink);
       color: #ffffff;
+      border-color: var(--ink);
     }
-    .btn-secondary {
-      background: #ffffff;
-      color: var(--text);
-      border: 1px solid #cbd5e1;
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
     }
-    .tasks-box {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 20px;
-      margin-bottom: 20px;
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.15s, box-shadow 0.15s;
     }
-    .tasks-box h3 {
-      margin: 0 0 8px;
-      font-size: 0.9rem;
-      color: var(--muted);
+    .tool-card:hover {
+      border-color: var(--line-strong);
+      box-shadow: 0 6px 20px rgba(18, 20, 23, 0.04);
     }
-    .tasks-box ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .tasks-box a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-    }
-    .tasks-box a:hover {
-      text-decoration: underline;
-    }
-    .clay-box {
-      background: #0f172a;
-      border: 1px solid #1e293b;
-      border-radius: 10px;
-      padding: 16px;
-      max-width: 100%;
-      overflow-x: auto;
-    }
-    .clay-header {
+    .tool-card.hidden { display: none; }
+    .tool-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
+      gap: 8px;
+      margin-bottom: 10px;
     }
-    .copy-btn {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1px solid #334155;
-      padding: 5px 12px;
-      border-radius: 6px;
-      cursor: pointer;
+    .tool-cat {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
       font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .tool-price {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--ink-secondary);
+      background: var(--surface-subtle);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+    .tool-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.08rem;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      margin: 0 0 10px;
+    }
+    .tool-card h3 a { text-decoration: none; color: var(--ink); }
+    .tool-card h3 a:hover { color: var(--accent); }
+    .tool-desc {
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      margin: 0 0 14px;
+      flex: 1;
+    }
+    .tool-meta { margin-bottom: 14px; }
+    .mono-pill {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: var(--ink-secondary);
+      background: var(--surface-subtle);
+      border: 1px solid var(--line);
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+    .tool-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .btn-card-primary {
+      flex: 1;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--ink);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background 0.15s;
+    }
+    .btn-card-primary:hover { background: var(--accent); }
+    .btn-card-ghost {
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .btn-card-ghost:hover { border-color: var(--ink); }
+    .api-drawer {
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
       font-size: 0.8rem;
     }
-    .endpoint-line {
-      font-size: 0.8rem;
-      color: #34d399;
-      margin-bottom: 8px;
+    .api-drawer summary {
+      cursor: pointer;
+      color: var(--ink-muted);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      user-select: none;
+    }
+    .api-drawer summary:hover { color: var(--ink); }
+    .drawer-inner { margin-top: 10px; }
+    .tpl-links {
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    .tpl-links span { font-weight: 600; color: var(--ink); }
+    .tpl-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .tpl-links a:hover { text-decoration: underline; }
+    .mini-code-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #1c2128;
+      color: #8b949e;
+      padding: 6px 10px;
+      border-radius: 6px 6px 0 0;
+      font-size: 0.7rem;
       word-break: break-all;
     }
-    pre {
-      margin: 0;
-      overflow-x: auto;
-      font-size: 0.82rem;
-      color: #e2e8f0;
+    .drawer-inner pre {
+      background: var(--code-bg);
+      color: var(--code-fg);
+      padding: 10px 12px;
+      border-radius: 0 0 6px 6px;
+      font-size: 0.74rem;
     }
-    footer {
-      text-align: center;
-      padding: 32px;
-      color: var(--muted);
-      background: #ffffff;
-      border-top: 1px solid var(--border);
+    .bento-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .bento-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .bento-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .bento-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+    .bento-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .bento-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.05rem;
+      margin: 0;
+      color: var(--ink);
+    }
+    .bento-card p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+    }
+    .ext-list {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: grid;
+      gap: 8px;
       font-size: 0.88rem;
     }
-    footer a { color: var(--accent); }
+    .ext-list a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ext-list a:hover { color: var(--accent); text-decoration: underline; }
+    @media (max-width: 980px) {
+      .hero-hub { grid-template-columns: 1fr; gap: 28px; }
+      .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .bento-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .tools-grid, .bento-4, .bento-2 { grid-template-columns: 1fr; }
+      .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <h1>StoreIntel Labs — 15 B2B Scrapers &amp; Official MCP Server</h1>
-    <p class="subtitle">
-      <strong>15 high-speed, browserless JSON/RPC Apify Actors</strong> wrapped in our official
-      <strong><code>storeintel-mcp</code></strong> server for <strong>Claude Desktop &amp; Cursor</strong>, plus ready-to-import
-      <strong>Make.com Blueprints</strong>, <strong>n8n Workflows</strong>, and <strong>Clay.com Enrichment Recipes</strong>.
-    </p>
-    <div class="top-links">
-      <a class="btn btn-primary" style="background:#7c3aed;border-color:#7c3aed;" href="#storeintel-mcp">&#x1F916; Official MCP Server (npx -y storeintel-mcp)</a>
-      <a class="btn btn-primary" href="https://apify.com/storeintel" target="_blank" rel="noopener">Explore All 15 Actors on Apify Store &nearr;</a>
-      <a class="btn btn-primary" href="#chrome-extensions">&#x1F9E9; Chrome &amp; Edge Extensions (Free)</a>
-      <a class="btn btn-secondary" style="border-color:#059669;color:#059669;font-weight:700;" href="samples.html">Free Live B2B Sample Datasets (CSV) &rarr;</a>
-      <a class="btn btn-secondary" href="https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Glama Verified MCP Listing &nearr;</a>
-      <a class="btn btn-secondary" href="https://www.npmjs.com/package/storeintel-mcp" target="_blank" rel="noopener">npm: storeintel-mcp &nearr;</a>
-      <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">1-Click Clay.com Workbook</a>
-      <a class="btn btn-secondary" href="llms.txt" target="_blank">llms.txt (AI Index)</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+        </span>
+        StoreIntel Labs
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#storeintel-mcp">MCP Server</a>
+        <a href="#directory">15 Tools</a>
+        <a href="#extensions">Extensions</a>
+        <a href="samples.html">Free CSVs</a>
+        <a class="nav-cta" href="https://apify.com/storeintel" target="_blank" rel="noopener">Apify Store &nearr;</a>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <article class="card" id="storeintel-mcp" style="border: 2px solid #7c3aed; background: linear-gradient(180deg, #faf5ff 0%, #ffffff 100%);">
-      <div class="card-header">
-        <span class="badge" style="background:#f3e8ff;color:#6d28d9;border-color:#d8b4fe;">&#x1F916; Official Model Context Protocol (MCP) Server &middot; Verified on Glama &amp; Official MCP Registry</span>
-        <span class="price-tag">MIT Open Source &middot; npx -y storeintel-mcp</span>
-      </div>
-      <h2><a href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">StoreIntel MCP Server — Give Claude Desktop &amp; Cursor 15 Live B2B &amp; E-Commerce Scrapers</a></h2>
-      <p class="desc">Connect all 15 StoreIntel browserless Apify Actors directly to <strong>Claude Desktop, Cursor, Windsurf, Cline, or n8n</strong> with one command. Enrich website emails &amp; 50+ tech signals, run 0–100 technical SEO audits, find Google Play &amp; Apple App Store developer leads, monitor Reddit B2B buying intent, and scrape Shopify, WooCommerce, Etsy, GitHub, YC, and ATS jobs directly from chat.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" style="background:#7c3aed;" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub: mikrozar-cell/storeintel-mcp &rarr;</a>
-        <a class="btn btn-primary" href="https://www.npmjs.com/package/storeintel-mcp" target="_blank" rel="noopener">npm Package (storeintel-mcp) &nearr;</a>
-        <a class="btn btn-secondary" href="https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Glama Verified Server &nearr;</a>
-        <a class="btn btn-secondary" href="https://registry.modelcontextprotocol.io/v0/servers?search=storeintel-mcp" target="_blank" rel="noopener">Official MCP Registry &nearr;</a>
-      </div>
-      <div class="tasks-box">
-        <h3>Dedicated MCP Tool Guides &amp; Schemas (15 Live Tools):</h3>
-        <ul style="columns: 2; column-gap: 24px;">
-          <li><a href="mcp/website-contacts-tech-stack-mcp.html">Website Email, Phone &amp; Tech-Stack Scraper MCP</a></li>
-          <li><a href="mcp/technical-seo-audit-mcp.html">Bulk Technical SEO Audit &amp; Score MCP</a></li>
-          <li><a href="mcp/shopify-woocommerce-scraper-mcp.html">Shopify &amp; WooCommerce Intelligence MCP</a></li>
-          <li><a href="mcp/reddit-b2b-buying-intent-mcp.html">Reddit B2B Buying-Intent Radar MCP</a></li>
-          <li><a href="mcp/google-play-developer-leads-mcp.html">Google Play Store &amp; Developer Leads MCP</a></li>
-          <li><a href="mcp/apple-app-store-leads-mcp.html">Apple App Store iOS &amp; Developer Leads MCP</a></li>
-          <li><a href="mcp/github-repos-developer-leads-mcp.html">GitHub Repos &amp; Maintainer Leads MCP</a></li>
-          <li><a href="mcp/etsy-shop-listings-mcp.html">Etsy Shop Listings &amp; Price Monitor MCP</a></li>
-          <li><a href="mcp/yc-startups-founders-mcp.html">Y Combinator Startups &amp; Founders MCP</a></li>
-          <li><a href="mcp/ats-jobs-tech-stack-mcp.html">Greenhouse, Lever &amp; Ashby Jobs MCP</a></li>
-          <li><a href="mcp/skool-communities-mrr-mcp.html">Skool Communities &amp; Creator MRR MCP</a></li>
-          <li><a href="mcp/substack-newsletter-leads-mcp.html">Substack Newsletter &amp; Sponsor Leads MCP</a></li>
-          <li><a href="mcp/shopify-app-store-churn-mcp.html">Shopify App Store &amp; 1-Star Churn Leads MCP</a></li>
-          <li><a href="mcp/chrome-web-store-scraper-mcp.html">Chrome Web Store Extensions &amp; Trader Leads MCP</a></li>
-          <li><a href="mcp/wordpress-plugins-scraper-mcp.html">WordPress.org Plugins &amp; Churn Leads MCP</a></li>
-        </ul>
-      </div>
-      <div class="clay-box">
-        <div class="clay-header">
-          <strong>Claude Desktop / Cursor MCP Config (<code>claude_desktop_config.json</code>)</strong>
-          <button class="copy-btn" onclick="copyCode('mcp-config', this)">Copy MCP JSON</button>
+  <main class="wrap">
+    <section class="hero-hub" id="storeintel-mcp">
+      <div>
+        <div class="eyebrow">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          Verified on npm &middot; Glama &middot; Official MCP Registry
         </div>
-        <div class="endpoint-line"><code>npx -y storeintel-mcp</code></div>
-        <pre id="mcp-config">{
+        <h1>15 Browserless B2B, SEO &amp; E-Commerce Scrapers in One MCP Server</h1>
+        <p class="lead">
+          Connect <strong>Claude Desktop, Cursor, Windsurf, Clay, n8n, and Make.com</strong> to live website contacts, 0–100 technical SEO audits, Shopify/WooCommerce/Etsy catalogs, app store developer emails, and Reddit buying-intent streams — zero headless Chrome.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Explore All 15 Tools
+          </a>
+          <a class="btn btn-outline" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub (MIT) &nearr;</a>
+          <a class="btn btn-outline" href="https://www.npmjs.com/package/storeintel-mcp" target="_blank" rel="noopener">npm Package &nearr;</a>
+        </div>
+        <div class="metrics-strip">
+          <div><div class="metric-val">15</div><div class="metric-lbl">Live Apify Actors</div></div>
+          <div><div class="metric-val">2–10s</div><div class="metric-lbl">Avg MCP Latency</div></div>
+          <div><div class="metric-val">$0.002</div><div class="metric-lbl">Pay-Per-Event</div></div>
+          <div><div class="metric-val">0</div><div class="metric-lbl">Headless Browsers</div></div>
+        </div>
+      </div>
+
+      <aside class="panel code-panel" aria-label="Quick MCP install">
+        <div class="panel-head">
+          <span>CLAUDE DESKTOP / CURSOR CONFIG</span>
+          <button class="copy-mini" onclick="copyText('hero-mcp-json', this)">Copy JSON</button>
+        </div>
+        <div style="padding:12px 18px 0; border-bottom:1px solid #2d333b; display:flex; justify-content:space-between; align-items:center; padding-bottom:10px;">
+          <code style="color:#34d399; font-family:'JetBrains Mono', monospace; font-size:0.86rem;" id="hero-npx">npx -y storeintel-mcp</code>
+          <button class="copy-mini" onclick="copyText('hero-npx', this)">Copy npx</button>
+        </div>
+        <pre id="hero-mcp-json">{
   &quot;mcpServers&quot;: {
     &quot;storeintel&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [&quot;-y&quot;, &quot;storeintel-mcp&quot;],
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
       &quot;env&quot;: {
         &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
       }
     }
   }
 }</pre>
-      </div>
-    </article>
-    <article class="card" id="chrome-extensions" style="border: 2px solid #2563eb;">
-      <div class="card-header">
-        <span class="badge">&#x1F9E9; Official Chrome &amp; Microsoft Edge Extensions (Manifest V3)</span>
-        <span class="price-tag">Free Install &middot; $19 Lifetime Pro Key</span>
-      </div>
-      <h2>StoreIntel Browser Extensions — 1-Click Shopify Spy, Skool MRR &amp; B2B Table Lead Extractor</h2>
-      <p class="desc">Install our official, privacy-first Manifest V3 extensions directly from the Chrome Web Store to inspect public Shopify storefronts and calculate Skool community MRR in one click, with optional $19 Lifetime Pro License Key for unlimited CSV/JSON exports.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/oemdcnkhnpjnpcbalcbfppeblfepnfdi" target="_blank" rel="noopener">Install StoreIntel: Shopify Spy &amp; Product CSV Exporter &rarr;</a>
-        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/emcboifchcknlchghjbafmiolpkklemb" target="_blank" rel="noopener">Install Skool &amp; Creator Intel: MRR Calculator &amp; CSV Exporter &rarr;</a>
-        <a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/storeintel-shopify-spy-/kcckfiheoolcijckhbippjnolflapppo" target="_blank" rel="noopener">Install Shopify Spy on Microsoft Edge Add-ons &rarr;</a>
-        <a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/skool-creator-intel-mr/mgklmaghabpglgkmokahioihgnbhhhen" target="_blank" rel="noopener">Install Skool Intel on Microsoft Edge &rarr;</a>
-        <a class="btn btn-primary" href="https://microsoftedge.microsoft.com/addons/detail/storeintel-b2b-lead-ema/eicagciipipjbnailepebbkpgfeedhne" target="_blank" rel="noopener">Install B2B Lead &amp; Table Extractor on Microsoft Edge &rarr;</a>
-        <a class="btn btn-secondary" style="background:#0f172a;color:#ffffff;border-color:#0f172a;" href="https://mikrozaar.gumroad.com/l/sawzow" target="_blank" rel="noopener">Unlock Pro License Key ($19 Lifetime Unlimited Exports) &nearr;</a>
-        <a class="btn btn-secondary" href="https://rapidapi.com/mikrozar-1NoawVerl/api/storeintel-b2b-e-commerce-intelligence" target="_blank" rel="noopener">StoreIntel REST API on RapidAPI Hub &nearr;</a>
-      </div>
-      <div class="tasks-box">
-        <h3>Live Chrome Web Store &amp; Edge Extensions &amp; Ecosystem Endpoints:</h3>
-        <ul>
-          <li><a href="https://chromewebstore.google.com/detail/oemdcnkhnpjnpcbalcbfppeblfepnfdi" target="_blank" rel="noopener">StoreIntel: Shopify Spy &amp; Product CSV Exporter</a> — Live on Chrome Web Store (<code>oemdcnkhnpjnpcbalcbfppeblfepnfdi</code>)</li>
-          <li><a href="https://chromewebstore.google.com/detail/emcboifchcknlchghjbafmiolpkklemb" target="_blank" rel="noopener">Skool &amp; Creator Intel: MRR Calculator &amp; CSV Exporter</a> — Live on Chrome Web Store (<code>emcboifchcknlchghjbafmiolpkklemb</code>)</li>
-          <li><a href="https://microsoftedge.microsoft.com/addons/detail/storeintel-shopify-spy-/kcckfiheoolcijckhbippjnolflapppo" target="_blank" rel="noopener">StoreIntel: Shopify Spy &amp; Product CSV Exporter (Microsoft Edge Add-ons)</a> — Live on Edge Store (<code>kcckfiheoolcijckhbippjnolflapppo</code>)</li>
-          <li><a href="https://microsoftedge.microsoft.com/addons/detail/skool-creator-intel-mr/mgklmaghabpglgkmokahioihgnbhhhen" target="_blank" rel="noopener">Skool &amp; Creator Intel: MRR Calculator &amp; CSV Exporter (Microsoft Edge Add-ons)</a> — Live on Edge Store (<code>mgklmaghabpglgkmokahioihgnbhhhen</code>)</li>
-          <li><a href="https://microsoftedge.microsoft.com/addons/detail/storeintel-b2b-lead-ema/eicagciipipjbnailepebbkpgfeedhne" target="_blank" rel="noopener">StoreIntel: B2B Lead, Email &amp; Table Extractor to CSV (Microsoft Edge Add-ons)</a> — Live on Edge Store (<code>eicagciipipjbnailepebbkpgfeedhne</code>)</li>
-          <li><a href="https://mikrozaar.gumroad.com/l/sawzow" target="_blank" rel="noopener">StoreIntel Pro — Lifetime License Key ($19 One-Time)</a> — Unlocks unlimited CSV/JSON exports across all StoreIntel Chrome Extensions</li>
-          <li><a href="https://rapidapi.com/mikrozar-1NoawVerl/api/storeintel-b2b-e-commerce-intelligence" target="_blank" rel="noopener">StoreIntel B2B &amp; E-Commerce Intelligence API on RapidAPI Hub</a> — Free tier (50 req/mo), Pro ($19/mo), Ultra ($49/mo)</li>
-          <li><a href="chrome-privacy.html">Chrome Extensions Privacy Policy</a> — ActiveTab-only architecture, zero background tracking</li>
-        </ul>
-      </div>
-    </article>
+      </aside>
+    </section>
 
-        <article class="card" id="ecommerce-store-intelligence-scraper">
-          <div class="card-header">
-            <span class="badge">E-Commerce &amp; D2C Lead Generation</span>
-            <span class="price-tag">$0.90 / 1,000 products</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/ecommerce-store-intelligence-scraper" target="_blank" rel="noopener">1. Shopify &amp; WooCommerce Scraper: Products, Stock &amp; Store Leads</a></h2>
-          <p class="desc">Automatically enrich a list of Shopify or WooCommerce store domains with verified contact emails, social links, 30+ detected pixels/apps (Klaviyo, Meta Pixel, TikTok, Judge.me, Gorgias), and exact variant inventory.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/ecommerce-store-intelligence-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/01_ecommerce-store-intelligence-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/01_ecommerce-store-intelligence-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/shopify-store-email-tech-stack-exact-inventory-scraper" target="_blank" rel="noopener">Shopify Store Email, Tech Stack &amp; Exact Inventory Scraper</a></li>
-<li><a href="https://apify.com/storeintel/woocommerce-product-price-inventory-scraper" target="_blank" rel="noopener">WooCommerce &amp; Shopify Product Price &amp; Discount Scraper</a></li>
-<li><a href="https://apify.com/storeintel/shopify-judgeme-loox-yotpo-reviews-scraper" target="_blank" rel="noopener">Shopify Judge.me, Okendo &amp; Yotpo Product Reviews Scraper</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-1', this)">Copy Clay JSON</button>
+    <section class="section" id="directory">
+      <div class="section-head">
+        <div class="section-kicker">01 / Interactive Tool Directory</div>
+        <h2>All 15 StoreIntel MCP Tools &amp; Apify Actors</h2>
+        <p class="section-sub">Every tool has a dedicated technical guide with live prompt examples, JSON output schemas, parameter tables, and Clay/n8n/Make integration recipes.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Filter tools by category">
+          <button class="filter-btn active" onclick="filterTools('all', this)">All (15)</button>
+          <button class="filter-btn" onclick="filterTools('b2b', this)">B2B Leads (6)</button>
+          <button class="filter-btn" onclick="filterTools('ecom', this)">E-Commerce (2)</button>
+          <button class="filter-btn" onclick="filterTools('seo', this)">Technical SEO (1)</button>
+          <button class="filter-btn" onclick="filterTools('aso', this)">App Stores &amp; ASO (2)</button>
+          <button class="filter-btn" onclick="filterTools('saas', this)">SaaS &amp; Dev (4)</button>
+        </div>
+        <a href="https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener" style="font-size:0.85rem; color:var(--accent); font-weight:600; text-decoration:none;">Glama Verified MCP Listing &nearr;</a>
+      </div>
+
+      <div class="tools-grid" id="tools-grid">
+        
+      <article class="tool-card" data-cat="b2b" id="website-contacts-tech-stack-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#0f766e;">01 / B2B Lead Generation</span>
+          <span class="tool-price">$2.00 / 1k domains</span>
+        </div>
+        <h3><a href="mcp/website-contacts-tech-stack-mcp.html">Website Email, Phone, Socials &amp; Tech-Stack Scraper</a></h3>
+        <p class="tool-desc">Extract business emails (including Cloudflare-obfuscated), phones, 9 social networks, contact pages, and 50+ CMS, CRM, and ad-pixel signals in bulk.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">enrich_website_contacts_tech</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/website-contacts-tech-stack-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/website-email-phone-socials-tech-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~website-email-phone-socials-tech-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-1', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~ecommerce-store-intelligence-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
             <pre id="clay-1">{
+  &quot;domains&quot;: [
+    &quot;{{Company Domain}}&quot;
+  ],
+  &quot;crawlContactPages&quot;: true,
+  &quot;maxPagesPerDomain&quot;: 3
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="seo" id="technical-seo-audit-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#1d4ed8;">02 / Technical SEO</span>
+          <span class="tool-price">$2.00 / 1k audits</span>
+        </div>
+        <h3><a href="mcp/technical-seo-audit-mcp.html">Bulk Website Technical SEO Audit &amp; Score Scraper</a></h3>
+        <p class="tool-desc">Score prospects 0–100 in bulk: checks title &amp; meta lengths, H1–H3 hierarchy, canonical &amp; noindex, JSON-LD, Open Graph, missing alt tags, robots.txt, sitemap.xml, and TTFB.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">audit_website_technical_seo</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/technical-seo-audit-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/website-technical-seo-audit-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~website-technical-seo-audit-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-2', this)">Copy</button>
+            </div>
+            <pre id="clay-2">{
+  &quot;urls&quot;: [
+    &quot;{{Prospect URL}}&quot;
+  ],
+  &quot;checkRobotsAndSitemap&quot;: true
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="ecom" id="shopify-woocommerce-scraper-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#b45309;">03 / E-Commerce</span>
+          <span class="tool-price">$0.90 / 1k products</span>
+        </div>
+        <h3><a href="mcp/shopify-woocommerce-scraper-mcp.html">Shopify &amp; WooCommerce Scraper: Products, Stock &amp; Leads</a></h3>
+        <p class="tool-desc">Enrich Shopify and WooCommerce store domains with verified emails, social links, 30+ detected pixels/apps (Klaviyo, Meta Pixel, Judge.me, Gorgias), and exact variant inventory.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_shopify_woocommerce_stores</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/shopify-woocommerce-scraper-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/ecommerce-store-intelligence-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/01_ecommerce-store-intelligence-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/01_ecommerce-store-intelligence-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/shopify-store-email-tech-stack-exact-inventory-scraper" target="_blank" rel="noopener">Shopify Store Email, Tech Stack &amp; Exact Inventory &nearr;</a> &middot; <a href="https://apify.com/storeintel/woocommerce-product-price-inventory-scraper" target="_blank" rel="noopener">WooCommerce &amp; Shopify Price &amp; Discount Scraper &nearr;</a> &middot; <a href="https://apify.com/storeintel/shopify-judgeme-loox-yotpo-reviews-scraper" target="_blank" rel="noopener">Shopify Judge.me, Okendo &amp; Yotpo Reviews &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~ecommerce-store-intelligence-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-3', this)">Copy</button>
+            </div>
+            <pre id="clay-3">{
   &quot;domains&quot;: [
     &quot;{{Store Domain}}&quot;
   ],
   &quot;scrapeProducts&quot;: true,
   &quot;maxProductsPerStore&quot;: 20,
   &quot;includeExactInventory&quot;: true,
-  &quot;includeStoreLeadProfile&quot;: true,
-  &quot;includeReviews&quot;: false
+  &quot;includeStoreLeadProfile&quot;: true
 }</pre>
           </div>
-        </article>
-        
-        <article class="card" id="shopify-app-store-scraper">
-          <div class="card-header">
-            <span class="badge">SaaS Churn &amp; Competitor Intelligence</span>
-            <span class="price-tag">$1.50 / 1,000 reviews</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/shopify-app-store-scraper" target="_blank" rel="noopener">2. Shopify App Store Scraper: Apps, Pricing, Developer Leads &amp; 1-Star Reviews</a></h2>
-          <p class="desc">Track newly posted 1-star and 2-star reviews on competing Shopify apps every morning, extract the frustrated merchant&#x27;s store name, country, and time spent using the app, and alert your sales team in Slack/HubSpot.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/shopify-app-store-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/02_shopify-app-store-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/02_shopify-app-store-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/shopify-app-1-star-churn-leads-scraper" target="_blank" rel="noopener">Shopify App 1-Star Reviews &amp; Competitor Churn Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/shopify-app-developer-email-pricing-scraper" target="_blank" rel="noopener">Shopify App Developer Emails, Pricing Plans &amp; SaaS Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/shopify-category-competitor-ranking-scraper" target="_blank" rel="noopener">Shopify App Store Category Ranking &amp; Keyword Discovery Scraper</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-2', this)">Copy Clay JSON</button>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="b2b" id="reddit-b2b-buying-intent-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#0f766e;">04 / B2B Lead Generation</span>
+          <span class="tool-price">$2.00 / 1k posts</span>
+        </div>
+        <h3><a href="mcp/reddit-b2b-buying-intent-mcp.html">Reddit Posts, Comments &amp; Buying-Intent Lead Scraper</a></h3>
+        <p class="tool-desc">Monitor subreddits and keywords with 0–100 B2B buying-intent scoring (tool recommendations, competitor alternatives) via resilient 4-engine fallback.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">monitor_reddit_b2b_leads</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/reddit-b2b-buying-intent-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/reddit-posts-comments-lead-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~reddit-posts-comments-lead-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-4', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~shopify-app-store-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-2">{
-  &quot;appHandlesOrUrls&quot;: [
-    &quot;{{Shopify App URL or Handle}}&quot;
-  ],
-  &quot;scrapeAppProfiles&quot;: true,
-  &quot;scrapeReviews&quot;: true,
-  &quot;maxReviewsPerApp&quot;: 30,
-  &quot;reviewRatingFilter&quot;: 1,
-  &quot;reviewSortBy&quot;: &quot;newest&quot;
-}</pre>
-          </div>
-        </article>
-        
-        <article class="card" id="chrome-web-store-scraper">
-          <div class="card-header">
-            <span class="badge">Browser Extension &amp; Security Intelligence</span>
-            <span class="price-tag">$1.50 / 1,000 reviews</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/chrome-web-store-scraper" target="_blank" rel="noopener">3. Chrome Web Store Scraper: Extensions, Trader Emails, Manifest &amp; Reviews</a></h2>
-          <p class="desc">Scrape Chrome Web Store extensions via Google batchexecute RPC to extract verified EU DSA trader support emails, physical addresses, active install counts, manifest.json permissions, and user bug reports.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/chrome-web-store-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/03_chrome-web-store-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/03_chrome-web-store-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/chrome-extension-developer-email-trader-lead-scraper" target="_blank" rel="noopener">Chrome Extension Developer Email, Trader Address &amp; SaaS Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/chrome-extension-reviews-bug-churn-scraper" target="_blank" rel="noopener">Chrome Extension User Reviews, Bug Reports &amp; Churn Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/chrome-extension-manifest-permissions-security-auditor" target="_blank" rel="noopener">Chrome Extension Manifest V3 Permissions &amp; Security Auditor</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-3', this)">Copy Clay JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~chrome-web-store-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-3">{
-  &quot;extensionUrlsOrIds&quot;: [
-    &quot;{{Chrome Extension URL or ID}}&quot;
-  ],
-  &quot;scrapeExtensionProfiles&quot;: true,
-  &quot;scrapeReviews&quot;: true,
-  &quot;maxReviewsPerExtension&quot;: 20
-}</pre>
-          </div>
-        </article>
-        
-        <article class="card" id="wordpress-plugin-directory-scraper">
-          <div class="card-header">
-            <span class="badge">WordPress &amp; WooCommerce Ecosystem Leads</span>
-            <span class="price-tag">$1.50 / 1,000 reviews</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/wordpress-plugin-directory-scraper" target="_blank" rel="noopener">4. WordPress Plugin Directory Scraper: Active Installs, Support &amp; Reviews</a></h2>
-          <p class="desc">Query the official WordPress.org Plugin API for active installs, support thread resolution rates, PHP/WP compatibility, donate/commercial links, and 1-star user reviews.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/wordpress-plugin-directory-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/04_wordpress-plugin-directory-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/04_wordpress-plugin-directory-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/woocommerce-plugin-active-installs-leads-scraper" target="_blank" rel="noopener">WooCommerce &amp; WordPress Plugin Active Installs &amp; Developer Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/wordpress-plugin-1-star-reviews-churn-scraper" target="_blank" rel="noopener">WordPress Plugin 1-Star Reviews &amp; Competitor Churn Scraper</a></li>
-<li><a href="https://apify.com/storeintel/wordpress-abandoned-plugin-unresolved-support-finder" target="_blank" rel="noopener">Abandoned WordPress Plugins &amp; Unresolved Support Threads Finder</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-4', this)">Copy Clay JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~wordpress-plugin-directory-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
             <pre id="clay-4">{
-  &quot;pluginSlugsOrUrls&quot;: [
-    &quot;{{WordPress Plugin Slug}}&quot;
+  &quot;subreddits&quot;: [
+    &quot;SaaS&quot;,
+    &quot;shopify&quot;
   ],
-  &quot;scrapePluginProfiles&quot;: true,
-  &quot;scrapeReviews&quot;: true,
-  &quot;maxReviewsPerPlugin&quot;: 20,
-  &quot;reviewRatingFilter&quot;: 1
-}</pre>
-          </div>
-        </article>
-        
-        <article class="card" id="greenhouse-lever-ashby-jobs-scraper">
-          <div class="card-header">
-            <span class="badge">B2B Hiring Intent &amp; Tech Stack Intelligence</span>
-            <span class="price-tag">$1.20 / 1,000 jobs</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/greenhouse-lever-ashby-jobs-scraper" target="_blank" rel="noopener">5. Greenhouse, Lever &amp; Ashby ATS Jobs Scraper: Salaries &amp; B2B Tech Stack Signals</a></h2>
-          <p class="desc">Automatically scrape open roles across Greenhouse, Lever, and AshbyHQ job boards, parse salary ranges, and detect 80+ enterprise SaaS/cloud tools (Snowflake, AWS, Kubernetes, Salesforce, HubSpot, Datadog) mentioned in job descriptions.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/greenhouse-lever-ashby-jobs-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/05_greenhouse-lever-ashby-jobs-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/05_greenhouse-lever-ashby-jobs-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/greenhouse-job-board-salaries-tech-stack-scraper" target="_blank" rel="noopener">Greenhouse Job Board, Salaries &amp; Tech Stack Scraper</a></li>
-<li><a href="https://apify.com/storeintel/ashby-lever-startup-jobs-hiring-signals-scraper" target="_blank" rel="noopener">Ashby &amp; Lever Startup Jobs &amp; Hiring Signals Scraper</a></li>
-<li><a href="https://apify.com/storeintel/b2b-company-tech-stack-hiring-velocity-detector" target="_blank" rel="noopener">B2B Company Tech Stack &amp; Hiring Velocity Detector</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-5', this)">Copy Clay JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~greenhouse-lever-ashby-jobs-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-5">{
-  &quot;companyTargets&quot;: [
-    &quot;{{Company ATS URL or Slug}}&quot;
+  &quot;searchQueries&quot;: [
+    &quot;looking for alternative&quot;
   ],
-  &quot;maxJobsPerCompany&quot;: 25,
-  &quot;includeCompanySummary&quot;: true,
-  &quot;keywordFilter&quot;: &quot;&quot;,
-  &quot;remoteOnly&quot;: false
-}</pre>
-          </div>
-        </article>
-        
-        <article class="card" id="skool-community-creator-leads-scraper">
-          <div class="card-header">
-            <span class="badge">Creator Economy &amp; High-Ticket Agency Leads</span>
-            <span class="price-tag">$3.00 / 1,000 creator leads</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/skool-community-creator-leads-scraper" target="_blank" rel="noopener">6. Skool Community &amp; Creator Leads Scraper: Estimated MRR, Pricing &amp; Socials</a></h2>
-          <p class="desc">Discover Skool communities by keyword, calculate estimated Monthly Recurring Revenue (MRR = members × monthly subscription price), and extract the founder&#x27;s Instagram, YouTube, LinkedIn, X/Twitter, and personal website.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/skool-community-creator-leads-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/06_skool-community-creator-leads-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/06_skool-community-creator-leads-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/skool-paid-community-mrr-revenue-calculator-scraper" target="_blank" rel="noopener">Skool Paid Community MRR &amp; Pricing Calculator Scraper</a></li>
-<li><a href="https://apify.com/storeintel/skool-creator-instagram-youtube-email-leads-scraper" target="_blank" rel="noopener">Skool Creator Instagram, YouTube &amp; Social Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/skool-affiliate-program-high-ticket-courses-finder" target="_blank" rel="noopener">Skool High-Commission Affiliate Communities Finder</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-6', this)">Copy Clay JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~skool-community-creator-leads-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-6">{
-  &quot;groupSlugsOrUrls&quot;: [
-    &quot;{{Skool Community URL or Slug}}&quot;
-  ],
-  &quot;searchQueries&quot;: [],
-  &quot;enrichCreatorSocials&quot;: true,
-  &quot;onlyPaidCommunities&quot;: false,
-  &quot;minEstimatedMrrUsd&quot;: 0
-}</pre>
-          </div>
-        </article>
-        
-        <article class="card" id="y-combinator-startups-founders-scraper">
-          <div class="card-header">
-            <span class="badge">Venture &amp; Startup Founder Outbound</span>
-            <span class="price-tag">$2.50 / 1,000 founder leads</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/y-combinator-startups-founders-scraper" target="_blank" rel="noopener">7. Y Combinator (YC) Startups &amp; Founders Scraper: LinkedIn, X &amp; Batch Data</a></h2>
-          <p class="desc">Extract structured Y Combinator startup profiles (batch, status, team headcount, website, tags) and emit individual founder B2B lead records with direct personal LinkedIn and X/Twitter URLs.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/y-combinator-startups-founders-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/07_y-combinator-startups-founders-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/07_y-combinator-startups-founders-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/yc-founder-linkedin-twitter-b2b-leads-scraper" target="_blank" rel="noopener">YC Founder LinkedIn &amp; X/Twitter B2B Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/y-combinator-w24-s24-ai-startups-directory-scraper" target="_blank" rel="noopener">Y Combinator AI Startups &amp; Batch Directory Scraper</a></li>
-<li><a href="https://apify.com/storeintel/yc-startup-team-size-hiring-status-scraper" target="_blank" rel="noopener">YC Startup Team Size, Website &amp; Socials Scraper</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-7', this)">Copy Clay JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~y-combinator-startups-founders-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-7">{
-  &quot;companySlugsOrUrls&quot;: [
-    &quot;{{YC Company Slug or URL}}&quot;
-  ],
-  &quot;emitIndividualFounderLeads&quot;: true
-}</pre>
-          </div>
-        </article>
-        
-        <article class="card" id="substack-newsletter-leads-posts-scraper">
-          <div class="card-header">
-            <span class="badge">Newsletter Sponsorship &amp; Media Outreach</span>
-            <span class="price-tag">$1.50 / 1,000 posts</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/substack-newsletter-leads-posts-scraper" target="_blank" rel="noopener">8. Substack Newsletter Leads, Authors &amp; Posts Scraper: Engagement &amp; Sponsorship Data</a></h2>
-          <p class="desc">Extract Substack publication sponsor leads (author bio, Twitter/X handle, paid subscription status, average reactions &amp; comments) and full post archives.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/substack-newsletter-leads-posts-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">Open Clay.com Shared Workbook</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/08_substack-newsletter-leads-posts-scraper.blueprint.json" download>Download Make.com Blueprint</a>
-            <a class="btn btn-secondary" href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/08_substack-newsletter-leads-posts-scraper_n8n_workflow.json" download>Download n8n Workflow JSON</a>
-          </div>
-          <div class="tasks-box">
-            <h3>Specialized 1-Click Apify Store Tasks:</h3>
-            <ul>
-              <li><a href="https://apify.com/storeintel/substack-newsletter-b2b-sponsorship-leads-scraper" target="_blank" rel="noopener">Substack Newsletter B2B Sponsorship Leads Scraper</a></li>
-<li><a href="https://apify.com/storeintel/substack-top-posts-engagement-metrics-scraper" target="_blank" rel="noopener">Substack Posts, Reactions &amp; Engagement Scraper</a></li>
-<li><a href="https://apify.com/storeintel/substack-paid-newsletter-authors-twitter-scraper" target="_blank" rel="noopener">Substack Paid Newsletter Authors &amp; Socials Scraper</a></li>
-            </ul>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com HTTP / Apify Column JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-8', this)">Copy Clay JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~substack-newsletter-leads-posts-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-8">{
-  &quot;publicationTargets&quot;: [
-    &quot;{{Substack Subdomain or Domain}}&quot;
-  ],
-  &quot;scrapePublicationProfiles&quot;: true,
-  &quot;scrapePosts&quot;: true,
-  &quot;maxPostsPerPublication&quot;: 10,
-  &quot;postSortBy&quot;: &quot;top&quot;
-}</pre>
-          </div>
-        </article>
-
-        <article class="card" id="website-email-phone-socials-tech-scraper">
-          <div class="card-header">
-            <span class="badge">B2B Contact &amp; Tech-Stack Enrichment</span>
-            <span class="price-tag">$2.00 / 1,000 domains</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/website-email-phone-socials-tech-scraper" target="_blank" rel="noopener">9. Bulk Website Email, Phone, Socials &amp; Tech-Stack Scraper</a></h2>
-          <p class="desc">Enrich bulk company domains with business emails (including Cloudflare-obfuscated emails), phone numbers, 9 social networks, contact/about pages, and 50+ detected CMS, CRM, analytics, and ad-pixel signals — completely browserless.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/website-email-phone-socials-tech-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (enrich_website_contacts_tech)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-9', this)">Copy JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~website-email-phone-socials-tech-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-9">{
-  &quot;domains&quot;: [&quot;{{Company Domain}}&quot;],
-  &quot;crawlContactPages&quot;: true,
-  &quot;maxPagesPerDomain&quot;: 3
-}</pre>
-          </div>
-        </article>
-
-        <article class="card" id="reddit-posts-comments-lead-scraper">
-          <div class="card-header">
-            <span class="badge">Social Listening &amp; Buying Intent</span>
-            <span class="price-tag">$2.00 / 1,000 posts</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/reddit-posts-comments-lead-scraper" target="_blank" rel="noopener">10. Reddit Posts, Comments &amp; B2B Buying-Intent Lead Scraper</a></h2>
-          <p class="desc">Monitor Reddit subreddits and keywords with automatic 0–100 B2B buying-intent scoring (detecting software requests, tool alternatives, and agency recommendations) plus extracted URLs and contact signals via 4-engine fallback.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/reddit-posts-comments-lead-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (monitor_reddit_b2b_leads)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-10', this)">Copy JSON</button>
-            </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~reddit-posts-comments-lead-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-10">{
-  &quot;subreddits&quot;: [&quot;SaaS&quot;, &quot;shopify&quot;],
-  &quot;searchQueries&quot;: [&quot;looking for alternative&quot;],
   &quot;maxPostsPerSource&quot;: 25,
   &quot;minIntentScore&quot;: 25
 }</pre>
           </div>
-        </article>
-
-        <article class="card" id="google-play-apps-developer-leads-scraper">
-          <div class="card-header">
-            <span class="badge">App Store &amp; ASO Lead Generation</span>
-            <span class="price-tag">$2.00 / 1,000 apps</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/google-play-apps-developer-leads-scraper" target="_blank" rel="noopener">11. Google Play Store Apps &amp; Developer Leads Scraper</a></h2>
-          <p class="desc">Search Android apps by keyword or package ID to extract verified developer contact emails, developer websites, install tiers, star ratings, review counts, pricing, and lead-quality scores for ASO, QA, and mobile growth agencies.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/google-play-apps-developer-leads-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (scrape_google_play_apps)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-11', this)">Copy JSON</button>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="aso" id="google-play-developer-leads-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#6d28d9;">05 / App Stores &amp; ASO</span>
+          <span class="tool-price">$2.00 / 1k apps</span>
+        </div>
+        <h3><a href="mcp/google-play-developer-leads-mcp.html">Google Play Store Apps &amp; Developer Leads Scraper</a></h3>
+        <p class="tool-desc">Search Android apps by keyword or package ID to extract verified public developer emails, websites, install tiers, star ratings, and ASO lead scores.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_google_play_apps</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/google-play-developer-leads-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/google-play-apps-developer-leads-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~google-play-apps-developer-leads-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-5', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~google-play-apps-developer-leads-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-11">{
-  &quot;searchQueries&quot;: [&quot;fitness tracker&quot;, &quot;shopify pos&quot;],
+            <pre id="clay-5">{
+  &quot;searchQueries&quot;: [
+    &quot;invoice maker&quot;,
+    &quot;habit tracker&quot;
+  ],
   &quot;maxAppsPerQuery&quot;: 20,
   &quot;country&quot;: &quot;us&quot;
 }</pre>
           </div>
-        </article>
-
-        <article class="card" id="apple-app-store-apps-developer-leads-scraper">
-          <div class="card-header">
-            <span class="badge">App Store &amp; iOS ASO Intelligence</span>
-            <span class="price-tag">$2.00 / 1,000 apps</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/apple-app-store-apps-developer-leads-scraper" target="_blank" rel="noopener">12. Apple App Store iOS Apps &amp; Developer Leads Scraper</a></h2>
-          <p class="desc">Query the official Apple iTunes Search/Lookup API and automatically enrich iOS developer websites to extract ratings, review counts, pricing, support URLs, verified business emails, and LinkedIn profiles.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/apple-app-store-apps-developer-leads-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (scrape_apple_app_store)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-12', this)">Copy JSON</button>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="aso" id="apple-app-store-leads-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#6d28d9;">06 / App Stores &amp; ASO</span>
+          <span class="tool-price">$2.00 / 1k apps</span>
+        </div>
+        <h3><a href="mcp/apple-app-store-leads-mcp.html">Apple App Store iOS Apps &amp; Developer Leads Scraper</a></h3>
+        <p class="tool-desc">Query Apple&#x27;s official iTunes Search &amp; Lookup API and automatically enrich iOS developer websites with verified business emails and LinkedIn profiles.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_apple_app_store</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/apple-app-store-leads-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/apple-app-store-apps-developer-leads-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~apple-app-store-apps-developer-leads-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-6', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~apple-app-store-apps-developer-leads-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-12">{
-  &quot;searchQueries&quot;: [&quot;invoice maker&quot;],
+            <pre id="clay-6">{
+  &quot;searchQueries&quot;: [
+    &quot;expense tracker&quot;
+  ],
   &quot;maxAppsPerQuery&quot;: 20,
   &quot;country&quot;: &quot;us&quot;,
   &quot;enrichDeveloperWebsite&quot;: true
 }</pre>
           </div>
-        </article>
-
-        <article class="card" id="github-repos-developers-leads-scraper">
-          <div class="card-header">
-            <span class="badge">DevTools &amp; Technical Recruiting</span>
-            <span class="price-tag">$2.00 / 1,000 leads</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/github-repos-developers-leads-scraper" target="_blank" rel="noopener">13. GitHub Repositories &amp; Developer Leads Scraper</a></h2>
-          <p class="desc">Find active open-source repositories by topic, language, or star count and enrich maintainer/owner profiles with public emails, personal websites, X/Twitter handles, company affiliations, and follower metrics.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/github-repos-developers-leads-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (scrape_github_repo_leads)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-13', this)">Copy JSON</button>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="saas" id="github-repos-developer-leads-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#334155;">07 / SaaS &amp; Developer Intel</span>
+          <span class="tool-price">$2.00 / 1k leads</span>
+        </div>
+        <h3><a href="mcp/github-repos-developer-leads-mcp.html">GitHub Repositories &amp; Maintainer Leads Scraper</a></h3>
+        <p class="tool-desc">Find active open-source repositories by topic, language, or star count and enrich owner profiles with public emails, personal websites, X/Twitter, and company info.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_github_repo_leads</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/github-repos-developer-leads-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/github-repos-developers-leads-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~github-repos-developers-leads-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-7', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~github-repos-developers-leads-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-13">{
-  &quot;searchQueries&quot;: [&quot;mcp server&quot;],
+            <pre id="clay-7">{
+  &quot;searchQueries&quot;: [
+    &quot;mcp server&quot;
+  ],
   &quot;language&quot;: &quot;TypeScript&quot;,
   &quot;minStars&quot;: 50,
   &quot;maxReposPerQuery&quot;: 20
 }</pre>
           </div>
-        </article>
-
-        <article class="card" id="etsy-shop-listings-price-scraper">
-          <div class="card-header">
-            <span class="badge">E-Commerce &amp; Marketplace Monitoring</span>
-            <span class="price-tag">$2.00 / 1,000 listings</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/etsy-shop-listings-price-scraper" target="_blank" rel="noopener">14. Etsy Shop Listings &amp; Price Monitor Scraper</a></h2>
-          <p class="desc">Monitor competitor Etsy shops via official shop RSS feeds to extract active product listings, prices, currencies, image URLs, and descriptions at scale — zero residential proxies or DataDome blocks.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/etsy-shop-listings-price-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (scrape_etsy_shops)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-14', this)">Copy JSON</button>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="ecom" id="etsy-shop-listings-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#b45309;">08 / E-Commerce</span>
+          <span class="tool-price">$2.00 / 1k listings</span>
+        </div>
+        <h3><a href="mcp/etsy-shop-listings-mcp.html">Etsy Shop Listings &amp; Price Monitor Scraper</a></h3>
+        <p class="tool-desc">Monitor competitor Etsy shops via official shop RSS feeds for active product listings, prices, currencies, and images — zero proxies or DataDome blocks.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_etsy_shops</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/etsy-shop-listings-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/etsy-shop-listings-price-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~etsy-shop-listings-price-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-8', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~etsy-shop-listings-price-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-14">{
-  &quot;shopNamesOrUrls&quot;: [&quot;{{Etsy Shop Name or URL}}&quot;],
+            <pre id="clay-8">{
+  &quot;shopNamesOrUrls&quot;: [
+    &quot;{{Etsy Shop Name}}&quot;
+  ],
   &quot;maxListingsPerShop&quot;: 50
 }</pre>
           </div>
-        </article>
-
-        <article class="card" id="website-technical-seo-audit-scraper">
-          <div class="card-header">
-            <span class="badge">SEO Agency &amp; Cold-Outreach Auditing</span>
-            <span class="price-tag">$2.00 / 1,000 audits</span>
-          </div>
-          <h2><a href="https://apify.com/storeintel/website-technical-seo-audit-scraper" target="_blank" rel="noopener">15. Bulk Website Technical SEO Audit &amp; Score Scraper</a></h2>
-          <p class="desc">Score prospects from 0 to 100 in bulk: checks title &amp; meta lengths, H1–H3 structure, canonical &amp; noindex directives, JSON-LD structured data, Open Graph, missing image alt tags, robots.txt, sitemap.xml, and TTFB latency.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="https://apify.com/storeintel/website-technical-seo-audit-scraper" target="_blank" rel="noopener">Open in Apify Store &rarr;</a>
-            <a class="btn btn-secondary" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Use via MCP (audit_website_technical_seo)</a>
-          </div>
-          <div class="clay-box">
-            <div class="clay-header">
-              <strong>Clay.com / API JSON Recipe</strong>
-              <button class="copy-btn" onclick="copyCode('clay-15', this)">Copy JSON</button>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="b2b" id="yc-startups-founders-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#0f766e;">09 / B2B Lead Generation</span>
+          <span class="tool-price">$2.50 / 1k leads</span>
+        </div>
+        <h3><a href="mcp/yc-startups-founders-mcp.html">Y Combinator (YC) Startups &amp; Founders Scraper</a></h3>
+        <p class="tool-desc">Extract Y Combinator startup profiles (batch, status, team size, website) and emit individual founder B2B lead records with direct personal LinkedIn and X URLs.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_yc_startups_founders</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/yc-startups-founders-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/y-combinator-startups-founders-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/07_y-combinator-startups-founders-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/07_y-combinator-startups-founders-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/yc-founder-linkedin-twitter-b2b-leads-scraper" target="_blank" rel="noopener">YC Founder LinkedIn &amp; X/Twitter B2B Leads &nearr;</a> &middot; <a href="https://apify.com/storeintel/y-combinator-w24-s24-ai-startups-directory-scraper" target="_blank" rel="noopener">YC AI Startups &amp; Batch Directory &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~y-combinator-startups-founders-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-9', this)">Copy</button>
             </div>
-            <div class="endpoint-line"><code>POST https://api.apify.com/v2/acts/storeintel~website-technical-seo-audit-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN</code></div>
-            <pre id="clay-15">{
-  &quot;urls&quot;: [&quot;{{Prospect Website URL}}&quot;],
-  &quot;checkRobotsAndSitemap&quot;: true
+            <pre id="clay-9">{
+  &quot;companySlugsOrUrls&quot;: [
+    &quot;{{YC Company Slug}}&quot;
+  ],
+  &quot;emitIndividualFounderLeads&quot;: true
 }</pre>
           </div>
-        </article>
-        
+        </details>
+      </article>
+      <article class="tool-card" data-cat="b2b" id="ats-jobs-tech-stack-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#0f766e;">10 / B2B Lead Generation</span>
+          <span class="tool-price">$1.20 / 1k jobs</span>
+        </div>
+        <h3><a href="mcp/ats-jobs-tech-stack-mcp.html">Greenhouse, Lever &amp; Ashby ATS Jobs &amp; Tech-Stack Scraper</a></h3>
+        <p class="tool-desc">Scrape open roles across Greenhouse, Lever, and AshbyHQ job boards, parse salary ranges, and detect 80+ enterprise SaaS/cloud tools mentioned in job descriptions.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_ats_jobs</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/ats-jobs-tech-stack-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/greenhouse-lever-ashby-jobs-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/05_greenhouse-lever-ashby-jobs-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/05_greenhouse-lever-ashby-jobs-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/greenhouse-job-board-salaries-tech-stack-scraper" target="_blank" rel="noopener">Greenhouse Jobs, Salaries &amp; Tech Stack &nearr;</a> &middot; <a href="https://apify.com/storeintel/ashby-lever-startup-jobs-hiring-signals-scraper" target="_blank" rel="noopener">Ashby &amp; Lever Startup Hiring Signals &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~greenhouse-lever-ashby-jobs-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-10', this)">Copy</button>
+            </div>
+            <pre id="clay-10">{
+  &quot;companyTargets&quot;: [
+    &quot;{{Company ATS URL}}&quot;
+  ],
+  &quot;maxJobsPerCompany&quot;: 25,
+  &quot;includeCompanySummary&quot;: true
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="b2b" id="skool-communities-mrr-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#0f766e;">11 / B2B Lead Generation</span>
+          <span class="tool-price">$3.00 / 1k leads</span>
+        </div>
+        <h3><a href="mcp/skool-communities-mrr-mcp.html">Skool Community &amp; Creator Leads Scraper (Est. MRR)</a></h3>
+        <p class="tool-desc">Discover Skool communities by keyword, estimate Monthly Recurring Revenue (members × price), and extract founder Instagram, YouTube, LinkedIn, X, and website.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_skool_communities</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/skool-communities-mrr-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/skool-community-creator-leads-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/06_skool-community-creator-leads-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/06_skool-community-creator-leads-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/skool-paid-community-mrr-revenue-calculator-scraper" target="_blank" rel="noopener">Skool Paid Community MRR Calculator &nearr;</a> &middot; <a href="https://apify.com/storeintel/skool-creator-instagram-youtube-email-leads-scraper" target="_blank" rel="noopener">Skool Creator Social Leads Scraper &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~skool-community-creator-leads-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-11', this)">Copy</button>
+            </div>
+            <pre id="clay-11">{
+  &quot;groupSlugsOrUrls&quot;: [
+    &quot;{{Skool Slug}}&quot;
+  ],
+  &quot;enrichCreatorSocials&quot;: true,
+  &quot;onlyPaidCommunities&quot;: false
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="b2b" id="substack-newsletter-leads-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#0f766e;">12 / B2B Lead Generation</span>
+          <span class="tool-price">$1.50 / 1k posts</span>
+        </div>
+        <h3><a href="mcp/substack-newsletter-leads-mcp.html">Substack Newsletter Sponsor Leads &amp; Posts Scraper</a></h3>
+        <p class="tool-desc">Extract Substack publication sponsor leads (author bio, X/Twitter handle, paid subscription status, average reactions &amp; comments) and full post archives.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_substack_newsletters</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/substack-newsletter-leads-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/substack-newsletter-leads-posts-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/08_substack-newsletter-leads-posts-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/08_substack-newsletter-leads-posts-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/substack-newsletter-b2b-sponsorship-leads-scraper" target="_blank" rel="noopener">Substack B2B Sponsorship Leads &nearr;</a> &middot; <a href="https://apify.com/storeintel/substack-top-posts-engagement-metrics-scraper" target="_blank" rel="noopener">Substack Posts &amp; Engagement Metrics &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~substack-newsletter-leads-posts-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-12', this)">Copy</button>
+            </div>
+            <pre id="clay-12">{
+  &quot;publicationTargets&quot;: [
+    &quot;{{Substack Subdomain}}&quot;
+  ],
+  &quot;scrapePublicationProfiles&quot;: true,
+  &quot;scrapePosts&quot;: true,
+  &quot;maxPostsPerPublication&quot;: 10
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="saas" id="shopify-app-store-churn-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#334155;">13 / SaaS &amp; Developer Intel</span>
+          <span class="tool-price">$1.50 / 1k reviews</span>
+        </div>
+        <h3><a href="mcp/shopify-app-store-churn-mcp.html">Shopify App Store Scraper: Pricing &amp; 1-Star Churn Leads</a></h3>
+        <p class="tool-desc">Track newly posted 1-star and 2-star reviews on competing Shopify apps, extract frustrated merchant store names, countries, and tenure, plus pricing plans.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_shopify_app_store</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/shopify-app-store-churn-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/shopify-app-store-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/02_shopify-app-store-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/02_shopify-app-store-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/shopify-app-1-star-churn-leads-scraper" target="_blank" rel="noopener">Shopify App 1-Star Competitor Churn Leads &nearr;</a> &middot; <a href="https://apify.com/storeintel/shopify-app-developer-email-pricing-scraper" target="_blank" rel="noopener">Shopify App Developer Emails &amp; Pricing &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~shopify-app-store-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-13', this)">Copy</button>
+            </div>
+            <pre id="clay-13">{
+  &quot;appHandlesOrUrls&quot;: [
+    &quot;{{Shopify App Handle}}&quot;
+  ],
+  &quot;scrapeAppProfiles&quot;: true,
+  &quot;scrapeReviews&quot;: true,
+  &quot;reviewRatingFilter&quot;: 1
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="saas" id="chrome-web-store-scraper-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#334155;">14 / SaaS &amp; Developer Intel</span>
+          <span class="tool-price">$1.50 / 1k reviews</span>
+        </div>
+        <h3><a href="mcp/chrome-web-store-scraper-mcp.html">Chrome Web Store Scraper: Trader Emails &amp; Reviews</a></h3>
+        <p class="tool-desc">Query Chrome Web Store extensions via Google RPC to extract verified EU DSA trader emails, physical addresses, active install counts, Manifest V3 permissions, and bug reports.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_chrome_web_store</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/chrome-web-store-scraper-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/chrome-web-store-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/03_chrome-web-store-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/03_chrome-web-store-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/chrome-extension-developer-email-trader-lead-scraper" target="_blank" rel="noopener">Chrome Extension Trader Email &amp; SaaS Leads &nearr;</a> &middot; <a href="https://apify.com/storeintel/chrome-extension-manifest-permissions-security-auditor" target="_blank" rel="noopener">Chrome Extension Manifest V3 Security Auditor &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~chrome-web-store-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-14', this)">Copy</button>
+            </div>
+            <pre id="clay-14">{
+  &quot;extensionUrlsOrIds&quot;: [
+    &quot;{{Chrome Extension ID}}&quot;
+  ],
+  &quot;scrapeExtensionProfiles&quot;: true,
+  &quot;scrapeReviews&quot;: true
+}</pre>
+          </div>
+        </details>
+      </article>
+      <article class="tool-card" data-cat="saas" id="wordpress-plugins-scraper-mcp">
+        <div class="tool-top">
+          <span class="tool-cat" style="color:#334155;">15 / SaaS &amp; Developer Intel</span>
+          <span class="tool-price">$1.50 / 1k reviews</span>
+        </div>
+        <h3><a href="mcp/wordpress-plugins-scraper-mcp.html">WordPress.org Plugin Directory &amp; Churn Scraper</a></h3>
+        <p class="tool-desc">Query the official WordPress.org Plugin API for active installs, support ticket resolution rates, PHP/WP compatibility, author websites, and 1-star user reviews.</p>
+        <div class="tool-meta">
+          <span class="mono-pill">scrape_wordpress_plugins</span>
+        </div>
+        <div class="tool-actions">
+          <a class="btn-card-primary" href="mcp/wordpress-plugins-scraper-mcp.html">MCP Guide &amp; Schema &rarr;</a>
+          <a class="btn-card-ghost" href="https://apify.com/storeintel/wordpress-plugin-directory-scraper" target="_blank" rel="noopener">Apify Store &nearr;</a>
+        </div>
+        <details class="api-drawer">
+          <summary>Clay / REST API JSON &amp; Templates</summary>
+          <div class="drawer-inner">
+            <div class="tpl-links"><span>Templates &amp; Tasks:</span> <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/n8n_workflows/04_wordpress-plugin-directory-scraper_n8n_workflow.json" download>n8n JSON</a> &middot; <a href="https://raw.githubusercontent.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay/main/make_blueprints/04_wordpress-plugin-directory-scraper.blueprint.json" download>Make Blueprint</a> &middot; <a href="https://apify.com/storeintel/woocommerce-plugin-active-installs-leads-scraper" target="_blank" rel="noopener">WooCommerce &amp; WP Plugin Active Installs &nearr;</a> &middot; <a href="https://apify.com/storeintel/wordpress-abandoned-plugin-unresolved-support-finder" target="_blank" rel="noopener">Abandoned WP Plugins &amp; Unresolved Support &nearr;</a></div>
+            <div class="mini-code-head">
+              <code>POST /v2/acts/storeintel~wordpress-plugin-directory-scraper/run-sync-get-dataset-items</code>
+              <button class="copy-mini" onclick="copyText('clay-15', this)">Copy</button>
+            </div>
+            <pre id="clay-15">{
+  &quot;pluginSlugsOrUrls&quot;: [
+    &quot;{{Plugin Slug}}&quot;
+  ],
+  &quot;scrapePluginProfiles&quot;: true,
+  &quot;scrapeReviews&quot;: true,
+  &quot;reviewRatingFilter&quot;: 1
+}</pre>
+          </div>
+        </details>
+      </article>
+      </div>
+    </section>
+
+    <section class="section" id="ecosystem">
+      <div class="section-head">
+        <div class="section-kicker">02 / Ecosystem &amp; Ready-to-Import Assets</div>
+        <h2>Connect to Clay, RapidAPI, or download live datasets</h2>
+      </div>
+      <div class="bento-4">
+        <a class="bento-card" href="samples.html">
+          <span class="bento-kicker">Free Data</span>
+          <h3>5 Live Sample CSVs &rarr;</h3>
+          <p>Inspect real output records across Shopify, YC, Skool, ATS jobs, and Chrome Web Store before running.</p>
+        </a>
+        <a class="bento-card" href="https://app.clay.com/shared-workbook/share_0toe8fdqHgFAJtmU6wQ" target="_blank" rel="noopener">
+          <span class="bento-kicker">Clay.com</span>
+          <h3>1-Click Shared Workbook &nearr;</h3>
+          <p>Pre-configured HTTP enrichment columns wired directly to StoreIntel Apify endpoints.</p>
+        </a>
+        <a class="bento-card" href="https://rapidapi.com/mikrozar-1NoawVerl/api/storeintel-b2b-e-commerce-intelligence" target="_blank" rel="noopener">
+          <span class="bento-kicker">REST API</span>
+          <h3>RapidAPI Hub &nearr;</h3>
+          <p>Direct REST endpoints with free 50 req/mo tier, Pro ($19/mo), and Ultra ($49/mo).</p>
+        </a>
+        <a class="bento-card" href="llms.txt" target="_blank">
+          <span class="bento-kicker">AI Index</span>
+          <h3>llms.txt Directory &rarr;</h3>
+          <p>Machine-readable index of all 15 StoreIntel Actors and MCP server metadata for AI agents.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="extensions">
+      <div class="section-head">
+        <div class="section-kicker">03 / Browser Extensions (Manifest V3)</div>
+        <h2>1-Click Chrome &amp; Microsoft Edge Extensions</h2>
+        <p class="lead" style="margin-bottom:0; font-size:0.98rem;">Privacy-first ActiveTab-only extensions for instant storefront inspection and table extraction. Free install with optional $19 Lifetime Pro Key for unlimited exports.</p>
+      </div>
+      <div class="bento-2">
+        <div class="spec-card">
+          <div class="spec-title">Chrome Web Store</div>
+          <ul class="ext-list">
+            <li><a href="https://chromewebstore.google.com/detail/oemdcnkhnpjnpcbalcbfppeblfepnfdi" target="_blank" rel="noopener">StoreIntel: Shopify Spy &amp; Product CSV Exporter &nearr;</a></li>
+            <li><a href="https://chromewebstore.google.com/detail/emcboifchcknlchghjbafmiolpkklemb" target="_blank" rel="noopener">Skool &amp; Creator Intel: MRR Calculator &amp; CSV Exporter &nearr;</a></li>
+          </ul>
+          <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-primary" style="padding:8px 14px; font-size:0.84rem;" href="https://mikrozaar.gumroad.com/l/sawzow" target="_blank" rel="noopener">Unlock Pro Key ($19 Lifetime) &nearr;</a>
+            <a class="btn btn-outline" style="padding:8px 14px; font-size:0.84rem;" href="chrome-privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-title">Microsoft Edge Add-ons</div>
+          <ul class="ext-list">
+            <li><a href="https://microsoftedge.microsoft.com/addons/detail/storeintel-shopify-spy-/kcckfiheoolcijckhbippjnolflapppo" target="_blank" rel="noopener">StoreIntel: Shopify Spy &amp; Product CSV Exporter &nearr;</a></li>
+            <li><a href="https://microsoftedge.microsoft.com/addons/detail/skool-creator-intel-mr/mgklmaghabpglgkmokahioihgnbhhhen" target="_blank" rel="noopener">Skool &amp; Creator Intel: MRR Calculator &amp; CSV Exporter &nearr;</a></li>
+            <li><a href="https://microsoftedge.microsoft.com/addons/detail/storeintel-b2b-lead-ema/eicagciipipjbnailepebbkpgfeedhne" target="_blank" rel="noopener">StoreIntel: B2B Lead, Email &amp; Table Extractor to CSV &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
-    Built by <a href="https://apify.com/storeintel" target="_blank" rel="noopener">StoreIntel Labs</a> &middot;
-    <a href="https://www.fiverr.com/sergey_gorbunov" target="_blank" rel="noopener">Hire on Fiverr</a> &middot;
-    <a href="https://github.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay" target="_blank" rel="noopener">GitHub</a> &middot;
-    <a href="sitemap.xml">Sitemap</a>
+    <div class="footer-inner">
+      <div>&copy; 2026 StoreIntel Labs &middot; Built for AI Agents, Growth Teams &amp; Developers</div>
+      <div class="footer-links">
+        <a href="https://apify.com/storeintel" target="_blank" rel="noopener">Apify Store</a>
+        <a href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">storeintel-mcp</a>
+        <a href="https://github.com/mikrozar-cell/b2b-ecommerce-saas-scrapers-n8n-clay" target="_blank" rel="noopener">Templates Repo</a>
+        <a href="https://www.fiverr.com/sergey_gorbunov" target="_blank" rel="noopener">Custom Automation</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
   </footer>
 
   <script>
-    function copyCode(id, btn) {
-      const text = document.getElementById(id).innerText;
-      navigator.clipboard.writeText(text);
+    function copyText(id, btn) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText);
       const old = btn.innerText;
-      btn.innerText = "Copied!";
-      setTimeout(() => btn.innerText = old, 1800);
+      btn.innerText = "Copied";
+      setTimeout(() => btn.innerText = old, 1600);
+    }
+    function filterTools(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.tool-card').forEach(card => {
+        if (cat === 'all' || card.getAttribute('data-cat') === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
     }
   </script>
 </body>
