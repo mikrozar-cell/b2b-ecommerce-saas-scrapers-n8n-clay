@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordPress.org Plugin Installs &amp; 1-Star Churn Scraper MCP</title>
+  <meta name="description" content="Scrape WordPress.org plugins inside Claude &amp; Cursor for active installs, support resolution rates, author websites &amp; 1–2 star churn reviews." />
+  <link rel="canonical" href="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/wordpress-plugins-scraper-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WordPress.org Plugin Installs &amp; 1-Star Churn Scraper MCP" />
+  <meta property="og:description" content="Scrape WordPress.org plugins inside Claude &amp; Cursor for active installs, support resolution rates, author websites &amp; 1–2 star churn reviews." />
+  <meta property="og:url" content="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/wordpress-plugins-scraper-mcp.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WordPress.org Plugin Installs &amp; 1-Star Churn Scraper MCP" />
+  <meta name="twitter:description" content="Scrape WordPress.org plugins inside Claude &amp; Cursor for active installs, support resolution rates, author websites &amp; 1–2 star churn reviews." />
+  <link rel="stylesheet" href="mcp-page.css" />
+  <style>:root { --accent: #334155; --accent-soft: #f1f5f9; --accent-border: #cbd5e1; }</style>
+  <script src="../analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "WordPress.org Plugins & Churn Leads MCP (storeintel-mcp)", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-Platform (Node.js / MCP / Cloud API)", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/wordpress-plugins-scraper-mcp.html", "description": "Scrape WordPress.org plugins inside Claude & Cursor for active installs, support resolution rates, author websites & 1–2 star churn reviews.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StoreIntel Hub", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/"}, {"@type": "ListItem", "position": 2, "name": "MCP Tools", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/#storeintel-mcp"}, {"@type": "ListItem", "position": 3, "name": "WordPress.org Plugins & Churn Leads MCP", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/wordpress-plugins-scraper-mcp.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it use the official WordPress.org API?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — metadata comes directly from the official WordPress.org Plugin API for maximum speed and accuracy."}}, {"@type": "Question", "name": "Can it detect abandoned plugins?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — lastUpdated, testedUpTo WP version, and supportThreadsResolved metrics make abandoned plugins trivial to filter."}}, {"@type": "Question", "name": "Can I get author contact emails?", "acceptedAnswer": {"@type": "Answer", "text": "Combine authorWebsite output with enrich_website_contacts_tech in one Claude prompt."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+        </span>
+        StoreIntel MCP
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#live-example">Example</a>
+        <a href="#setup">Setup</a>
+        <a href="#parameters">Schema</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://apify.com/storeintel/wordpress-plugin-directory-scraper" target="_blank" rel="noopener">Open on Apify &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">StoreIntel Hub</a>
+      <span>/</span>
+      <a href="../index.html#storeintel-mcp">15 MCP Tools</a>
+      <span>/</span>
+      <span>WordPress.org Plugins &amp; Churn Leads MCP</span>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <div class="eyebrow">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          SaaS &amp; Developer Intel &middot; Browserless MCP Tool
+        </div>
+        <h1>WordPress.org Plugins &amp; Churn Leads MCP</h1>
+        <p class="lead">Query the official WordPress.org Plugin API from Claude Desktop or Cursor to analyze active install counts, support ticket resolution rates, PHP/WP compatibility, author websites, and 1–2 star churn reviews.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#setup">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            Connect to Claude / Cursor
+          </a>
+          <a class="btn btn-outline" href="https://apify.com/storeintel/wordpress-plugin-directory-scraper" target="_blank" rel="noopener">Try Actor on Apify Store &nearr;</a>
+          <a class="btn btn-outline" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub (MIT)</a>
+        </div>
+      </div>
+
+      <aside class="spec-card" aria-label="Technical specifications">
+        <div class="spec-title">Tool Specification</div>
+        <ul class="spec-list">
+          <li><span class="spec-k">MCP Tool</span><span class="spec-v">scrape_wordpress_plugins</span></li>
+          <li><span class="spec-k">Architecture</span><span class="spec-v">Async HTTP / JSON (No Chrome)</span></li>
+          <li><span class="spec-k">Typical Latency</span><span class="spec-v">1–4s / plugin</span></li>
+          <li><span class="spec-k">Pay-Per-Event</span><span class="spec-v">$1.50 / 1,000 reviews</span></li>
+          <li><span class="spec-k">Safety Hints</span><span class="spec-v">readOnlyHint + maxSpendUsd</span></li>
+          <li><span class="spec-k">Registry</span><span class="spec-v">npm &middot; Glama &middot; Official MCP</span></li>
+        </ul>
+        <div class="cmd-bar">
+          <span id="npx-cmd">npx -y storeintel-mcp</span>
+          <button class="copy-mini" onclick="copyText('npx-cmd', this)">Copy</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="live-example">
+      <div class="section-head">
+        <div class="section-kicker">01 / Prompt &rarr; Structured JSON</div>
+        <h2>What your AI agent sends and gets back</h2>
+        <p class="section-sub">Ask in plain English inside Claude Desktop, Cursor, or Windsurf. The MCP server runs the browserless scraper and returns clean structured JSON ready for reasoning or CSV export.</p>
+      </div>
+      <div class="split-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <span>NATURAL LANGUAGE PROMPT</span>
+            <button class="copy-mini" style="background:var(--surface);color:var(--ink);border-color:var(--line-strong);" onclick="copyText('prompt-src', this)">Copy prompt</button>
+          </div>
+          <div class="prompt-body">
+            <blockquote class="prompt-quote" id="prompt-src">Use scrape_wordpress_plugins with searchQueries=[&#x27;woocommerce checkout&#x27;], maxPluginsPerQuery=15, scrapeReviews=true, onlyChurnLeads=true. Highlight plugins with 10,000+ active installs and poor support resolution.</blockquote>
+          </div>
+        </div>
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>STRUCTURED DATASET RECORD (JSON)</span>
+            <span>HTTP 200 &middot; 1–4s / plugin</span>
+          </div>
+          <pre>{
+  &quot;slug&quot;: &quot;example-woo-plugin&quot;,
+  &quot;activeInstalls&quot;: 40000,
+  &quot;rating&quot;: 3.8,
+  &quot;supportThreadsResolvedPct&quot;: 22,
+  &quot;lastUpdated&quot;: &quot;11 months ago&quot;,
+  &quot;authorWebsite&quot;: &quot;https://exampleplugins.com&quot;
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="setup">
+      <div class="section-head">
+        <div class="section-kicker">02 / 60-Second Integration</div>
+        <h2>Install once, unlock all 15 StoreIntel tools</h2>
+        <p class="section-sub">Works out of the box with Apify's free $5/month starter tier. No local Python environment or browser binaries required.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="switchTab('claude', this)">Claude Desktop</button>
+        <button class="tab-btn" onclick="switchTab('cursor', this)">Cursor (.cursor/mcp.json)</button>
+        <button class="tab-btn" onclick="switchTab('curl', this)">Direct REST API (cURL)</button>
+      </div>
+      <div id="tab-claude" class="tab-pane active">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>claude_desktop_config.json</span>
+            <button class="copy-mini" onclick="copyText('cfg-claude', this)">Copy JSON</button>
+          </div>
+          <pre id="cfg-claude">{
+  &quot;mcpServers&quot;: {
+    &quot;storeintel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
+      }
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div id="tab-cursor" class="tab-pane">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>.cursor/mcp.json</span>
+            <button class="copy-mini" onclick="copyText('cfg-cursor', this)">Copy JSON</button>
+          </div>
+          <pre id="cfg-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;storeintel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
+      }
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div id="tab-curl" class="tab-pane">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>Apify Synchronous REST Endpoint</span>
+            <button class="copy-mini" onclick="copyText('cfg-curl', this)">Copy cURL</button>
+          </div>
+          <pre id="cfg-curl">curl -X POST &#x27;https://api.apify.com/v2/acts/storeintel~wordpress-plugin-directory-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&#x27; \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -d &#x27;{&quot;pluginSlugsOrUrls&quot;: [&quot;example&quot;]}&#x27;</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="parameters">
+      <div class="section-head">
+        <div class="section-kicker">03 / Input Schema</div>
+        <h2>Parameters for <code>scrape_wordpress_plugins</code></h2>
+        <p class="section-sub">Validated with Zod schemas and annotated with <code>readOnlyHint: true</code> for safe autonomous tool execution.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Parameter</th><th>Type</th><th>Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class='param-name'>pluginSlugsOrUrls</td><td class='param-type'>string[]</td><td><code>[]</code></td><td>WordPress.org plugin slugs or URLs.</td></tr>
+<tr><td class='param-name'>searchQueries</td><td class='param-type'>string[]</td><td><code>[]</code></td><td>Keywords to search the official WordPress.org plugin directory.</td></tr>
+<tr><td class='param-name'>scrapeReviews</td><td class='param-type'>boolean</td><td><code>false</code></td><td>Set true to extract user reviews.</td></tr>
+<tr><td class='param-name'>onlyChurnLeads</td><td class='param-type'>boolean</td><td><code>false</code></td><td>Filter strictly to 1–2 star reviews.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases">
+      <div class="section-head">
+        <div class="section-kicker">04 / Production Workflows</div>
+        <h2>How engineering &amp; growth teams use it</h2>
+      </div>
+      <div class="cases-grid">
+        <article class='case-card'><div class='case-num'>01 / USE CASE</div><h3>Abandoned Plugin Opportunity Finder</h3><p>Spot plugins with 20,000+ active installs that haven&#x27;t been updated in 12+ months or have unresolved support threads.</p></article>
+<article class='case-card'><div class='case-num'>02 / USE CASE</div><h3>WordPress Acquisition Sourcing</h3><p>Extract author websites and pair with enrich_website_contacts_tech for direct acquisition outreach.</p></article>
+<article class='case-card'><div class='case-num'>03 / USE CASE</div><h3>WooCommerce Ecosystem Research</h3><p>Benchmark active install distributions and user pain points across WooCommerce extensions.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head">
+        <div class="section-kicker">05 / Frequently Asked Questions</div>
+        <h2>Technical FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class='faq-item' open><summary>Does it use the official WordPress.org API?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Yes — metadata comes directly from the official WordPress.org Plugin API for maximum speed and accuracy.</p></details>
+<details class='faq-item' ><summary>Can it detect abandoned plugins?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Yes — lastUpdated, testedUpTo WP version, and supportThreadsResolved metrics make abandoned plugins trivial to filter.</p></details>
+<details class='faq-item' ><summary>Can I get author contact emails?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Combine authorWebsite output with enrich_website_contacts_tech in one Claude prompt.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="related">
+      <div class="section-head">
+        <div class="section-kicker">06 / Explore More Tools</div>
+        <h2>Related tools in <code>storeintel-mcp</code></h2>
+      </div>
+      <div class="related-grid">
+        <a class='rel-card' href='shopify-woocommerce-scraper-mcp.html'><div class='rel-cat'>E-Commerce</div><div class='rel-title'>Shopify &amp; WooCommerce Intelligence MCP</div><p class='rel-desc'>Scrape Shopify &amp; WooCommerce catalogs, prices, exact variant inventory, store emails &amp; 30+ apps/pixels inside Claud...</p></a>
+<a class='rel-card' href='shopify-app-store-churn-mcp.html'><div class='rel-cat'>SaaS &amp; Developer Intel</div><div class='rel-title'>Shopify App Store &amp; 1-Star Churn Leads MCP</div><p class='rel-desc'>Scrape Shopify App Store pricing, developer contacts &amp; 1–2 star churn reviews inside Claude &amp; Cursor to find unhapp...</p></a>
+<a class='rel-card' href='technical-seo-audit-mcp.html'><div class='rel-cat'>Technical SEO</div><div class='rel-title'>Bulk Technical SEO Audit &amp; Score MCP</div><p class='rel-desc'>Run instant 0–100 technical SEO audits inside Claude Desktop &amp; Cursor: check title/meta lengths, H1–H3, canonical, ...</p></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>&copy; 2026 StoreIntel Labs &middot; Open-Source MIT MCP Server</div>
+      <div class="footer-links">
+        <a href="../index.html">All 15 Tools Hub</a>
+        <a href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.npmjs.com/package/storeintel-mcp" target="_blank" rel="noopener">npm</a>
+        <a href="https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Glama</a>
+        <a href="https://apify.com/storeintel" target="_blank" rel="noopener">Apify Store</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyText(id, btn) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText);
+      const orig = btn.innerText;
+      btn.innerText = "Copied";
+      setTimeout(() => btn.innerText = orig, 1600);
+    }
+    function switchTab(name, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + name).classList.add('active');
+    }
+  </script>
+</body>
+</html>

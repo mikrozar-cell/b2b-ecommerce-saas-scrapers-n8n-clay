@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reddit B2B Buying-Intent Lead Scraper MCP for Claude &amp; Cursor</title>
+  <meta name="description" content="Monitor Reddit subreddits &amp; keywords for software recommendations and tool alternatives with 0–100 buying-intent scoring inside Claude Desktop &amp; Cursor." />
+  <link rel="canonical" href="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/reddit-b2b-buying-intent-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Reddit B2B Buying-Intent Lead Scraper MCP for Claude &amp; Cursor" />
+  <meta property="og:description" content="Monitor Reddit subreddits &amp; keywords for software recommendations and tool alternatives with 0–100 buying-intent scoring inside Claude Desktop &amp; Cursor." />
+  <meta property="og:url" content="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/reddit-b2b-buying-intent-mcp.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Reddit B2B Buying-Intent Lead Scraper MCP for Claude &amp; Cursor" />
+  <meta name="twitter:description" content="Monitor Reddit subreddits &amp; keywords for software recommendations and tool alternatives with 0–100 buying-intent scoring inside Claude Desktop &amp; Cursor." />
+  <link rel="stylesheet" href="mcp-page.css" />
+  <style>:root { --accent: #0f766e; --accent-soft: #ecfdf5; --accent-border: #99f6e4; }</style>
+  <script src="../analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Reddit B2B Buying-Intent Radar MCP (storeintel-mcp)", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-Platform (Node.js / MCP / Cloud API)", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/reddit-b2b-buying-intent-mcp.html", "description": "Monitor Reddit subreddits & keywords for software recommendations and tool alternatives with 0–100 buying-intent scoring inside Claude Desktop & Cursor.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StoreIntel Hub", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/"}, {"@type": "ListItem", "position": 2, "name": "MCP Tools", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/#storeintel-mcp"}, {"@type": "ListItem", "position": 3, "name": "Reddit B2B Buying-Intent Radar MCP", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/reddit-b2b-buying-intent-mcp.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do most Reddit scrapers fail on cloud servers?", "acceptedAnswer": {"@type": "Answer", "text": "Reddit aggressively blocks datacenter IPs with HTTP 403. This Actor automatically falls back across Arctic Shift, Pullpush, and Atom RSS so your MCP agent still gets fresh posts."}}, {"@type": "Question", "name": "How is the 0–100 buying-intent score calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It scores explicit recommendation phrasing, comparison/alternative keywords, urgency markers, and outbound contact/URL signals."}}, {"@type": "Question", "name": "Can I filter only high-intent leads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — set minIntentScore to 25 or higher to skip memes and general discussion."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+        </span>
+        StoreIntel MCP
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#live-example">Example</a>
+        <a href="#setup">Setup</a>
+        <a href="#parameters">Schema</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://apify.com/storeintel/reddit-posts-comments-lead-scraper" target="_blank" rel="noopener">Open on Apify &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">StoreIntel Hub</a>
+      <span>/</span>
+      <a href="../index.html#storeintel-mcp">15 MCP Tools</a>
+      <span>/</span>
+      <span>Reddit B2B Buying-Intent Radar MCP</span>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <div class="eyebrow">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          B2B Lead Generation &middot; Browserless MCP Tool
+        </div>
+        <h1>Reddit B2B Buying-Intent Radar MCP</h1>
+        <p class="lead">Surface real buyers actively asking for software alternatives, agency recommendations, or automation help across any subreddit — scored 0–100 for commercial intent and backed by a resilient 4-engine fallback.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#setup">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            Connect to Claude / Cursor
+          </a>
+          <a class="btn btn-outline" href="https://apify.com/storeintel/reddit-posts-comments-lead-scraper" target="_blank" rel="noopener">Try Actor on Apify Store &nearr;</a>
+          <a class="btn btn-outline" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub (MIT)</a>
+        </div>
+      </div>
+
+      <aside class="spec-card" aria-label="Technical specifications">
+        <div class="spec-title">Tool Specification</div>
+        <ul class="spec-list">
+          <li><span class="spec-k">MCP Tool</span><span class="spec-v">monitor_reddit_b2b_leads</span></li>
+          <li><span class="spec-k">Architecture</span><span class="spec-v">Async HTTP / JSON (No Chrome)</span></li>
+          <li><span class="spec-k">Typical Latency</span><span class="spec-v">2–7s / run</span></li>
+          <li><span class="spec-k">Pay-Per-Event</span><span class="spec-v">$2.00 / 1,000 posts</span></li>
+          <li><span class="spec-k">Safety Hints</span><span class="spec-v">readOnlyHint + maxSpendUsd</span></li>
+          <li><span class="spec-k">Registry</span><span class="spec-v">npm &middot; Glama &middot; Official MCP</span></li>
+        </ul>
+        <div class="cmd-bar">
+          <span id="npx-cmd">npx -y storeintel-mcp</span>
+          <button class="copy-mini" onclick="copyText('npx-cmd', this)">Copy</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="live-example">
+      <div class="section-head">
+        <div class="section-kicker">01 / Prompt &rarr; Structured JSON</div>
+        <h2>What your AI agent sends and gets back</h2>
+        <p class="section-sub">Ask in plain English inside Claude Desktop, Cursor, or Windsurf. The MCP server runs the browserless scraper and returns clean structured JSON ready for reasoning or CSV export.</p>
+      </div>
+      <div class="split-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <span>NATURAL LANGUAGE PROMPT</span>
+            <button class="copy-mini" style="background:var(--surface);color:var(--ink);border-color:var(--line-strong);" onclick="copyText('prompt-src', this)">Copy prompt</button>
+          </div>
+          <div class="prompt-body">
+            <blockquote class="prompt-quote" id="prompt-src">Run monitor_reddit_b2b_leads on subreddits [&#x27;SaaS&#x27;, &#x27;shopify&#x27;, &#x27;n8n&#x27;] with minIntentScore=25 and maxPostsPerSource=20. Summarize the top 8 people actively looking for a tool or developer.</blockquote>
+          </div>
+        </div>
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>STRUCTURED DATASET RECORD (JSON)</span>
+            <span>HTTP 200 &middot; 2–7s / run</span>
+          </div>
+          <pre>{
+  &quot;subreddit&quot;: &quot;r/SaaS&quot;,
+  &quot;title&quot;: &quot;Looking for a lightweight alternative to Clay for enriching 5k domains&quot;,
+  &quot;intentScore&quot;: 75,
+  &quot;intentSignals&quot;: [
+    &quot;looking for alternative&quot;,
+    &quot;budget/tool evaluation&quot;
+  ],
+  &quot;author&quot;: &quot;founder_ops&quot;,
+  &quot;url&quot;: &quot;https://www.reddit.com/r/SaaS/comments/...&quot;
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="setup">
+      <div class="section-head">
+        <div class="section-kicker">02 / 60-Second Integration</div>
+        <h2>Install once, unlock all 15 StoreIntel tools</h2>
+        <p class="section-sub">Works out of the box with Apify's free $5/month starter tier. No local Python environment or browser binaries required.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="switchTab('claude', this)">Claude Desktop</button>
+        <button class="tab-btn" onclick="switchTab('cursor', this)">Cursor (.cursor/mcp.json)</button>
+        <button class="tab-btn" onclick="switchTab('curl', this)">Direct REST API (cURL)</button>
+      </div>
+      <div id="tab-claude" class="tab-pane active">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>claude_desktop_config.json</span>
+            <button class="copy-mini" onclick="copyText('cfg-claude', this)">Copy JSON</button>
+          </div>
+          <pre id="cfg-claude">{
+  &quot;mcpServers&quot;: {
+    &quot;storeintel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
+      }
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div id="tab-cursor" class="tab-pane">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>.cursor/mcp.json</span>
+            <button class="copy-mini" onclick="copyText('cfg-cursor', this)">Copy JSON</button>
+          </div>
+          <pre id="cfg-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;storeintel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
+      }
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div id="tab-curl" class="tab-pane">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>Apify Synchronous REST Endpoint</span>
+            <button class="copy-mini" onclick="copyText('cfg-curl', this)">Copy cURL</button>
+          </div>
+          <pre id="cfg-curl">curl -X POST &#x27;https://api.apify.com/v2/acts/storeintel~reddit-posts-comments-lead-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&#x27; \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -d &#x27;{&quot;subreddits&quot;: [&quot;example&quot;]}&#x27;</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="parameters">
+      <div class="section-head">
+        <div class="section-kicker">03 / Input Schema</div>
+        <h2>Parameters for <code>monitor_reddit_b2b_leads</code></h2>
+        <p class="section-sub">Validated with Zod schemas and annotated with <code>readOnlyHint: true</code> for safe autonomous tool execution.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Parameter</th><th>Type</th><th>Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class='param-name'>subreddits</td><td class='param-type'>string[]</td><td><code>[]</code></td><td>Subreddit names without r/ prefix (e.g. [&#x27;SaaS&#x27;, &#x27;shopify&#x27;, &#x27;n8n&#x27;]).</td></tr>
+<tr><td class='param-name'>searchQueries</td><td class='param-type'>string[]</td><td><code>[]</code></td><td>Keyword phrases such as &#x27;looking for alternative&#x27; or &#x27;recommend a tool&#x27;.</td></tr>
+<tr><td class='param-name'>maxPostsPerSource</td><td class='param-type'>integer</td><td><code>25</code></td><td>Maximum posts returned per subreddit or query.</td></tr>
+<tr><td class='param-name'>minIntentScore</td><td class='param-type'>integer</td><td><code>0</code></td><td>Filter out low-intent chatter (recommended: 25–40 for sales monitoring).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases">
+      <div class="section-head">
+        <div class="section-kicker">04 / Production Workflows</div>
+        <h2>How engineering &amp; growth teams use it</h2>
+      </div>
+      <div class="cases-grid">
+        <article class='case-card'><div class='case-num'>01 / USE CASE</div><h3>Daily Buying-Intent Alerts</h3><p>Ask Claude every morning which founders asked for alternatives to your competitors in the last 24 hours.</p></article>
+<article class='case-card'><div class='case-num'>02 / USE CASE</div><h3>Product Discovery &amp; Pain Mining</h3><p>Extract recurring complaints and feature requests across niche subreddits before building.</p></article>
+<article class='case-card'><div class='case-num'>03 / USE CASE</div><h3>Reliable Cloud Execution</h3><p>Built-in 4-engine fallback (Reddit JSON -&gt; Arctic Shift -&gt; Pullpush -&gt; Atom RSS) avoids empty runs when AWS IPs get throttled.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head">
+        <div class="section-kicker">05 / Frequently Asked Questions</div>
+        <h2>Technical FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class='faq-item' open><summary>Why do most Reddit scrapers fail on cloud servers?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Reddit aggressively blocks datacenter IPs with HTTP 403. This Actor automatically falls back across Arctic Shift, Pullpush, and Atom RSS so your MCP agent still gets fresh posts.</p></details>
+<details class='faq-item' ><summary>How is the 0–100 buying-intent score calculated?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>It scores explicit recommendation phrasing, comparison/alternative keywords, urgency markers, and outbound contact/URL signals.</p></details>
+<details class='faq-item' ><summary>Can I filter only high-intent leads?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Yes — set minIntentScore to 25 or higher to skip memes and general discussion.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="related">
+      <div class="section-head">
+        <div class="section-kicker">06 / Explore More Tools</div>
+        <h2>Related tools in <code>storeintel-mcp</code></h2>
+      </div>
+      <div class="related-grid">
+        <a class='rel-card' href='website-contacts-tech-stack-mcp.html'><div class='rel-cat'>B2B Lead Generation</div><div class='rel-title'>Website Email, Phone &amp; Tech-Stack Scraper MCP</div><p class='rel-desc'>Enrich bulk domains with business emails (incl. Cloudflare decoding), phones, 9 socials &amp; 50+ tech signals directly...</p></a>
+<a class='rel-card' href='yc-startups-founders-mcp.html'><div class='rel-cat'>B2B Lead Generation</div><div class='rel-title'>Y Combinator Startups &amp; Founders MCP</div><p class='rel-desc'>Extract Y Combinator startup profiles, batches, team sizes &amp; direct Founder LinkedIn and X/Twitter leads inside Cla...</p></a>
+<a class='rel-card' href='github-repos-developer-leads-mcp.html'><div class='rel-cat'>SaaS &amp; Developer Intel</div><div class='rel-title'>GitHub Repos &amp; Maintainer Leads MCP</div><p class='rel-desc'>Search GitHub repos by topic, language &amp; stars and enrich maintainer profiles with public emails, websites, X handl...</p></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>&copy; 2026 StoreIntel Labs &middot; Open-Source MIT MCP Server</div>
+      <div class="footer-links">
+        <a href="../index.html">All 15 Tools Hub</a>
+        <a href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.npmjs.com/package/storeintel-mcp" target="_blank" rel="noopener">npm</a>
+        <a href="https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Glama</a>
+        <a href="https://apify.com/storeintel" target="_blank" rel="noopener">Apify Store</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyText(id, btn) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText);
+      const orig = btn.innerText;
+      btn.innerText = "Copied";
+      setTimeout(() => btn.innerText = orig, 1600);
+    }
+    function switchTab(name, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + name).classList.add('active');
+    }
+  </script>
+</body>
+</html>

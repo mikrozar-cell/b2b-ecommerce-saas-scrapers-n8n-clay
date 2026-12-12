@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify App Store 1-Star Churn Reviews &amp; SaaS Leads MCP</title>
+  <meta name="description" content="Scrape Shopify App Store pricing, developer contacts &amp; 1–2 star churn reviews inside Claude &amp; Cursor to find unhappy merchants and SaaS product gaps." />
+  <link rel="canonical" href="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/shopify-app-store-churn-mcp.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shopify App Store 1-Star Churn Reviews &amp; SaaS Leads MCP" />
+  <meta property="og:description" content="Scrape Shopify App Store pricing, developer contacts &amp; 1–2 star churn reviews inside Claude &amp; Cursor to find unhappy merchants and SaaS product gaps." />
+  <meta property="og:url" content="https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/shopify-app-store-churn-mcp.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shopify App Store 1-Star Churn Reviews &amp; SaaS Leads MCP" />
+  <meta name="twitter:description" content="Scrape Shopify App Store pricing, developer contacts &amp; 1–2 star churn reviews inside Claude &amp; Cursor to find unhappy merchants and SaaS product gaps." />
+  <link rel="stylesheet" href="mcp-page.css" />
+  <style>:root { --accent: #334155; --accent-soft: #f1f5f9; --accent-border: #cbd5e1; }</style>
+  <script src="../analytics.js"></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Shopify App Store & 1-Star Churn Leads MCP (storeintel-mcp)", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-Platform (Node.js / MCP / Cloud API)", "url": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/shopify-app-store-churn-mcp.html", "description": "Scrape Shopify App Store pricing, developer contacts & 1–2 star churn reviews inside Claude & Cursor to find unhappy merchants and SaaS product gaps.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "StoreIntel Labs", "url": "https://apify.com/storeintel"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StoreIntel Hub", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/"}, {"@type": "ListItem", "position": 2, "name": "MCP Tools", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/#storeintel-mcp"}, {"@type": "ListItem", "position": 3, "name": "Shopify App Store & 1-Star Churn Leads MCP", "item": "https://mikrozar-cell.github.io/b2b-ecommerce-saas-scrapers-n8n-clay/mcp/shopify-app-store-churn-mcp.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it extract the reviewing merchant's store name?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — every review record includes merchant store name, country, rating, date, and duration of app usage."}}, {"@type": "Question", "name": "Can I filter strictly to 1-star reviews sorted by newest?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — pass reviewRatingFilter=1 and reviewSortBy='newest'."}}, {"@type": "Question", "name": "Can I enrich the merchant store domain afterward?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — pass identified store domains straight into scrape_shopify_woocommerce_stores."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+        </span>
+        StoreIntel MCP
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#live-example">Example</a>
+        <a href="#setup">Setup</a>
+        <a href="#parameters">Schema</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://apify.com/storeintel/shopify-app-store-scraper" target="_blank" rel="noopener">Open on Apify &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">StoreIntel Hub</a>
+      <span>/</span>
+      <a href="../index.html#storeintel-mcp">15 MCP Tools</a>
+      <span>/</span>
+      <span>Shopify App Store &amp; 1-Star Churn Leads MCP</span>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <div class="eyebrow">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          SaaS &amp; Developer Intel &middot; Browserless MCP Tool
+        </div>
+        <h1>Shopify App Store &amp; 1-Star Churn Leads MCP</h1>
+        <p class="lead">Monitor competing Shopify apps for newly posted 1-star and 2-star reviews, extract the frustrated merchant&#x27;s store name, country, and time spent using the app, plus full app pricing and developer metadata.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#setup">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            Connect to Claude / Cursor
+          </a>
+          <a class="btn btn-outline" href="https://apify.com/storeintel/shopify-app-store-scraper" target="_blank" rel="noopener">Try Actor on Apify Store &nearr;</a>
+          <a class="btn btn-outline" href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub (MIT)</a>
+        </div>
+      </div>
+
+      <aside class="spec-card" aria-label="Technical specifications">
+        <div class="spec-title">Tool Specification</div>
+        <ul class="spec-list">
+          <li><span class="spec-k">MCP Tool</span><span class="spec-v">scrape_shopify_app_store</span></li>
+          <li><span class="spec-k">Architecture</span><span class="spec-v">Async HTTP / JSON (No Chrome)</span></li>
+          <li><span class="spec-k">Typical Latency</span><span class="spec-v">2–6s / app</span></li>
+          <li><span class="spec-k">Pay-Per-Event</span><span class="spec-v">$1.50 / 1,000 reviews</span></li>
+          <li><span class="spec-k">Safety Hints</span><span class="spec-v">readOnlyHint + maxSpendUsd</span></li>
+          <li><span class="spec-k">Registry</span><span class="spec-v">npm &middot; Glama &middot; Official MCP</span></li>
+        </ul>
+        <div class="cmd-bar">
+          <span id="npx-cmd">npx -y storeintel-mcp</span>
+          <button class="copy-mini" onclick="copyText('npx-cmd', this)">Copy</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="live-example">
+      <div class="section-head">
+        <div class="section-kicker">01 / Prompt &rarr; Structured JSON</div>
+        <h2>What your AI agent sends and gets back</h2>
+        <p class="section-sub">Ask in plain English inside Claude Desktop, Cursor, or Windsurf. The MCP server runs the browserless scraper and returns clean structured JSON ready for reasoning or CSV export.</p>
+      </div>
+      <div class="split-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <span>NATURAL LANGUAGE PROMPT</span>
+            <button class="copy-mini" style="background:var(--surface);color:var(--ink);border-color:var(--line-strong);" onclick="copyText('prompt-src', this)">Copy prompt</button>
+          </div>
+          <div class="prompt-body">
+            <blockquote class="prompt-quote" id="prompt-src">Run scrape_shopify_app_store on [&#x27;klaviyo-email-marketing&#x27;, &#x27;judgeme&#x27;] with reviewRatingFilter=1 and maxReviewsPerApp=20. Group the top recurring merchant complaints and list affected store names.</blockquote>
+          </div>
+        </div>
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>STRUCTURED DATASET RECORD (JSON)</span>
+            <span>HTTP 200 &middot; 2–6s / app</span>
+          </div>
+          <pre>{
+  &quot;appHandle&quot;: &quot;judgeme&quot;,
+  &quot;merchantStore&quot;: &quot;Nordic Home Goods&quot;,
+  &quot;country&quot;: &quot;United Kingdom&quot;,
+  &quot;rating&quot;: 1,
+  &quot;timeUsingApp&quot;: &quot;Over 1 year&quot;,
+  &quot;reviewBody&quot;: &quot;Widget slowed down our collection page after the latest update...&quot;
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="setup">
+      <div class="section-head">
+        <div class="section-kicker">02 / 60-Second Integration</div>
+        <h2>Install once, unlock all 15 StoreIntel tools</h2>
+        <p class="section-sub">Works out of the box with Apify's free $5/month starter tier. No local Python environment or browser binaries required.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="switchTab('claude', this)">Claude Desktop</button>
+        <button class="tab-btn" onclick="switchTab('cursor', this)">Cursor (.cursor/mcp.json)</button>
+        <button class="tab-btn" onclick="switchTab('curl', this)">Direct REST API (cURL)</button>
+      </div>
+      <div id="tab-claude" class="tab-pane active">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>claude_desktop_config.json</span>
+            <button class="copy-mini" onclick="copyText('cfg-claude', this)">Copy JSON</button>
+          </div>
+          <pre id="cfg-claude">{
+  &quot;mcpServers&quot;: {
+    &quot;storeintel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
+      }
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div id="tab-cursor" class="tab-pane">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>.cursor/mcp.json</span>
+            <button class="copy-mini" onclick="copyText('cfg-cursor', this)">Copy JSON</button>
+          </div>
+          <pre id="cfg-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;storeintel&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;storeintel-mcp&quot;
+      ],
+      &quot;env&quot;: {
+        &quot;APIFY_TOKEN&quot;: &quot;apify_api_YOUR_TOKEN_HERE&quot;
+      }
+    }
+  }
+}</pre>
+        </div>
+      </div>
+      <div id="tab-curl" class="tab-pane">
+        <div class="panel code-panel">
+          <div class="panel-head">
+            <span>Apify Synchronous REST Endpoint</span>
+            <button class="copy-mini" onclick="copyText('cfg-curl', this)">Copy cURL</button>
+          </div>
+          <pre id="cfg-curl">curl -X POST &#x27;https://api.apify.com/v2/acts/storeintel~shopify-app-store-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&#x27; \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -d &#x27;{&quot;appHandlesOrUrls&quot;: [&quot;example&quot;]}&#x27;</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="parameters">
+      <div class="section-head">
+        <div class="section-kicker">03 / Input Schema</div>
+        <h2>Parameters for <code>scrape_shopify_app_store</code></h2>
+        <p class="section-sub">Validated with Zod schemas and annotated with <code>readOnlyHint: true</code> for safe autonomous tool execution.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Parameter</th><th>Type</th><th>Default</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class='param-name'>appHandlesOrUrls</td><td class='param-type'>string[]</td><td><code>Required</code></td><td>Shopify App Store handles or full apps.shopify.com URLs.</td></tr>
+<tr><td class='param-name'>scrapeAppProfiles</td><td class='param-type'>boolean</td><td><code>true</code></td><td>Extracts pricing tiers, rating breakdown, and developer info.</td></tr>
+<tr><td class='param-name'>scrapeReviews</td><td class='param-type'>boolean</td><td><code>true</code></td><td>Extracts merchant reviews with store name, country, and tenure.</td></tr>
+<tr><td class='param-name'>reviewRatingFilter</td><td class='param-type'>integer</td><td><code>1</code></td><td>Filter by star rating (1–5) to isolate churn signals.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases">
+      <div class="section-head">
+        <div class="section-kicker">04 / Production Workflows</div>
+        <h2>How engineering &amp; growth teams use it</h2>
+      </div>
+      <div class="cases-grid">
+        <article class='case-card'><div class='case-num'>01 / USE CASE</div><h3>Competitor Churn Interception</h3><p>Spot merchants leaving 1-star reviews on competing Shopify apps and reach out with a better alternative.</p></article>
+<article class='case-card'><div class='case-num'>02 / USE CASE</div><h3>Micro-SaaS Idea Validation</h3><p>Mine 1–2 star reviews across an entire category to find recurring feature gaps worth building.</p></article>
+<article class='case-card'><div class='case-num'>03 / USE CASE</div><h3>Pricing Tier Benchmarking</h3><p>Compare free plans, trial lengths, and monthly pricing across Shopify app categories.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head">
+        <div class="section-kicker">05 / Frequently Asked Questions</div>
+        <h2>Technical FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <details class='faq-item' open><summary>Does it extract the reviewing merchant&#x27;s store name?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Yes — every review record includes merchant store name, country, rating, date, and duration of app usage.</p></details>
+<details class='faq-item' ><summary>Can I filter strictly to 1-star reviews sorted by newest?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Yes — pass reviewRatingFilter=1 and reviewSortBy=&#x27;newest&#x27;.</p></details>
+<details class='faq-item' ><summary>Can I enrich the merchant store domain afterward?<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg></summary><p>Yes — pass identified store domains straight into scrape_shopify_woocommerce_stores.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="related">
+      <div class="section-head">
+        <div class="section-kicker">06 / Explore More Tools</div>
+        <h2>Related tools in <code>storeintel-mcp</code></h2>
+      </div>
+      <div class="related-grid">
+        <a class='rel-card' href='shopify-woocommerce-scraper-mcp.html'><div class='rel-cat'>E-Commerce</div><div class='rel-title'>Shopify &amp; WooCommerce Intelligence MCP</div><p class='rel-desc'>Scrape Shopify &amp; WooCommerce catalogs, prices, exact variant inventory, store emails &amp; 30+ apps/pixels inside Claud...</p></a>
+<a class='rel-card' href='chrome-web-store-scraper-mcp.html'><div class='rel-cat'>SaaS &amp; Developer Intel</div><div class='rel-title'>Chrome Web Store Extensions &amp; Trader Leads MCP</div><p class='rel-desc'>Scrape Chrome Web Store extensions via Google RPC inside Claude &amp; Cursor: extract EU DSA trader emails, active user...</p></a>
+<a class='rel-card' href='wordpress-plugins-scraper-mcp.html'><div class='rel-cat'>SaaS &amp; Developer Intel</div><div class='rel-title'>WordPress.org Plugins &amp; Churn Leads MCP</div><p class='rel-desc'>Scrape WordPress.org plugins inside Claude &amp; Cursor for active installs, support resolution rates, author websites ...</p></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>&copy; 2026 StoreIntel Labs &middot; Open-Source MIT MCP Server</div>
+      <div class="footer-links">
+        <a href="../index.html">All 15 Tools Hub</a>
+        <a href="https://github.com/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.npmjs.com/package/storeintel-mcp" target="_blank" rel="noopener">npm</a>
+        <a href="https://glama.ai/mcp/servers/mikrozar-cell/storeintel-mcp" target="_blank" rel="noopener">Glama</a>
+        <a href="https://apify.com/storeintel" target="_blank" rel="noopener">Apify Store</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyText(id, btn) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText);
+      const orig = btn.innerText;
+      btn.innerText = "Copied";
+      setTimeout(() => btn.innerText = orig, 1600);
+    }
+    function switchTab(name, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + name).classList.add('active');
+    }
+  </script>
+</body>
+</html>
